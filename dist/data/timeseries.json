@@ -1,6 +1,8 @@
 {
-  "checked_at": "2026-12-02T23:37:00.340162Z",
-  "errors": [],
+  "checked_at": "2026-12-04T02:43:40.611556Z",
+  "errors": [
+    "ChEMBL: <urlopen error [Errno 111] Connection refused>"
+  ],
   "publications": {
     "dataset": {
       "": [
@@ -3093,7 +3095,7 @@
       },
       {
         "year": 2026,
-        "annual": 377,
+        "annual": 379,
         "partial": true,
         "sources": [
           {
@@ -3101,9 +3103,9 @@
             "url": "https://api.datacite.org/dois?client-id=ethz.marvel&resource-type-id=dataset&page%5Bsize%5D=25&query=publicationYear%3A2026"
           }
         ],
-        "total": 2817
+        "total": 2819
       }
     ],
-    "as_of": "2026-12-02T23:37:34.310957Z"
+    "as_of": "2026-12-04T02:43:47.792339Z"
   }
 }

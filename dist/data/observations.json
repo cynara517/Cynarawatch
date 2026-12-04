@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-02T23:37:00.315263Z",
+  "checked_at": "2026-12-04T02:43:40.586464Z",
   "items": [
     {
       "id": "uspto-full",
@@ -20,9 +20,9 @@
     },
     {
       "id": "ord",
-      "revision": "398d7349d4218eccf8782a350a13588c7c7fb88f",
-      "url": "https://github.com/open-reaction-database/ord-data/commit/398d7349d4218eccf8782a350a13588c7c7fb88f",
-      "upstream_date": "2026-11-12T16:26:44Z",
+      "revision": "c50a2e82d1285c01128ad1ab693ffbde22e251a7",
+      "url": "https://github.com/open-reaction-database/ord-data/commit/c50a2e82d1285c01128ad1ab693ffbde22e251a7",
+      "upstream_date": "2026-12-03T22:21:12Z",
       "signal": "repository_change",
       "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
     },
@@ -84,9 +84,9 @@
     },
     {
       "id": "matbench",
-      "revision": "8163f797920af4115f04325f4193179ee363856e",
-      "url": "https://github.com/materialsproject/matbench/commit/8163f797920af4115f04325f4193179ee363856e",
-      "upstream_date": "2026-12-01T12:14:18Z",
+      "revision": "452090053f86ba2bdc3c949bebcdab8f57b5cde7",
+      "url": "https://github.com/materialsproject/matbench/commit/452090053f86ba2bdc3c949bebcdab8f57b5cde7",
+      "upstream_date": "2026-12-03T11:35:25Z",
       "signal": "repository_change",
       "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
     },
@@ -384,6 +384,30 @@
     }
   ],
   "events": [
+    {
+      "id": "ord",
+      "name": "Open Reaction Database",
+      "observation": {
+        "revision": "c50a2e82d1285c01128ad1ab693ffbde22e251a7",
+        "url": "https://github.com/open-reaction-database/ord-data/commit/c50a2e82d1285c01128ad1ab693ffbde22e251a7",
+        "upstream_date": "2026-12-03T22:21:12Z",
+        "signal": "repository_change",
+        "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
+      },
+      "observed_at": "2026-12-04T02:43:40.586464Z"
+    },
+    {
+      "id": "matbench",
+      "name": "Matbench",
+      "observation": {
+        "revision": "452090053f86ba2bdc3c949bebcdab8f57b5cde7",
+        "url": "https://github.com/materialsproject/matbench/commit/452090053f86ba2bdc3c949bebcdab8f57b5cde7",
+        "upstream_date": "2026-12-03T11:35:25Z",
+        "signal": "repository_change",
+        "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
+      },
+      "observed_at": "2026-12-04T02:43:40.586464Z"
+    },
     {
       "id": "matbench",
       "name": "Matbench",
