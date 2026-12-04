@@ -1,14 +1,16 @@
 # CynaraWatch · Shifan Chen
 
+**English** | [简体中文](README.zh-CN.md)
+
 A bilingual home for **My Benchmarks**, **My Papers**, **My Competitions** and **ChemWatch**. The existing repository URL, data feeds, CLI and monitoring skill remain available.
 
-[Visit CynaraWatch](https://cynara517.github.io/Cynarawatch/) · [My Benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html) · [My Papers](https://cynara517.github.io/Cynarawatch/papers/index.html) · [My Competitions](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en) · [ChemWatch](https://cynara517.github.io/Cynarawatch/chemwatch.html)
+[Visit CynaraWatch](https://cynara517.github.io/Cynarawatch/?lang=en) · [My Benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) · [My Papers](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en) · [My Competitions](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en) · [ChemWatch](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=en)
 
 Build the shared navigation and bilingual pages with `python3 scripts/build_site.py`. Paper translations are maintained in `content/papers-translations.json`; Chinese stories live in `dist/papers/app.js`. Third-party paper figures retain their source licenses; see `dist/papers/assets/ATTRIBUTION.md`.
 
 ## My Competitions
 
-The Bohrium Playground standings were captured on 4 December 2026. Each entry links to the design and the screenshot from that date.
+The three Bohrium leaderboards were captured on 4 December 2026. Each competition entry links to its design and original screenshots.
 
 | Competition | Result | My entry |
 | --- | --- | --- |
@@ -16,6 +18,7 @@ The Bohrium Playground standings were captured on 4 December 2026. Each entry li
 | [Science Pilot · Internal task-authoring competition](https://play.bohrium.com/questions/authoring-competition) | **20th of 31**, task quality 67.8714 / 100 | [Multiscale amorphous-silicon benchmark](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en#science-pilot) |
 | [Research Agent Harness Optimization · Literature track, round 1](https://play.bohrium.com/competition/science-reliability) | No published rank | [Literature retrieval, evidence and citation checks](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en#literature-harness) |
 | [Scientific Data Annotation Competition](https://www.bohrium.com/competitions/53854561357?tab=introduce) | **Bronze award** | [RXNParadigm design](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en#rxnparadigm) · [Live app](https://rxnparadigm-7m55hf6bdtp8ufctedt9po.streamlit.app/) · [Source](https://github.com/cynara517/RXNParadigm) |
+| [2025 China Collegiate Computing Contest · Intelligent Interaction Innovation](https://www.sc.sdu.edu.cn/info/1033/5243.htm) | Competition entry | [SCI Research Assistant · Agent design](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en#sci-rescue) · [Project on Coze (Chinese)](https://www.coze.cn/store/agent/7500567196163702795?bot_id=true) |
 
 <details>
 <summary>See the fifth-place Chem harness result and architecture</summary>
@@ -39,12 +42,9 @@ flowchart TD
 
 ## ChemWatch tools and data
 
-
-**English** | [简体中文](README.zh-CN.md)
-
 **A public catalog of chemical datasets and benchmarks, with a portable monitoring CLI and Agent Skill for your own AI.**
 
-[Website](https://cynara517.github.io/Cynarawatch/) · [Public catalog JSON](https://cynara517.github.io/Cynarawatch/data/catalog.json) · [Agent Skill](skills/chemwatch-monitor/SKILL.md)
+[Website](https://cynara517.github.io/Cynarawatch/?lang=en) · [Public catalog JSON](https://cynara517.github.io/Cynarawatch/data/catalog.json) · [Agent Skill](skills/chemwatch-monitor/SKILL.md)
 
 Browsing the website, installing the tools and reading the catalog require no ChatGPT or GitHub account. The CLI uses only the Python 3.10+ standard library. Your AI interprets reports; your chosen harness or the local watcher handles execution and scheduling.
 

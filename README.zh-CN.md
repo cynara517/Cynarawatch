@@ -1,14 +1,16 @@
-# CynaraWatch · Shifan Chen
+# CynaraWatch · 陈诗凡
 
-陈诗凡的中英文研究主页，包含 **My Benchmarks、My Papers、我的比赛和 ChemWatch**。现有仓库地址、数据接口、CLI 和监测技能继续可用。
+[English](README.md) | **简体中文**
 
-[访问总站](https://cynara517.github.io/Cynarawatch/) · [评测设计](https://cynara517.github.io/Cynarawatch/benchmarks/index.html) · [我的论文](https://cynara517.github.io/Cynarawatch/papers/index.html) · [我的比赛](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html)
+陈诗凡的中英文研究主页，包含 **我的评测、我的论文、我的比赛和化学观测站**。现有仓库地址、数据接口、CLI 和监测技能继续可用。
+
+[访问总站](https://cynara517.github.io/Cynarawatch/?lang=zh) · [我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) · [我的论文](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh) · [我的比赛](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=zh)
 
 运行 `python3 scripts/build_site.py` 生成共享导航与中英文页面。论文译文位于 `content/papers-translations.json`，中文叙述位于 `dist/papers/app.js`。论文图片保留各自来源许可，见 `dist/papers/assets/ATTRIBUTION.md`。
 
 ## 我的比赛
 
-玻尔 Playground 的名次取自 2026 年 12 月 4 日官方榜单。点击作品名可查看设计架构和当天的截图。
+玻尔三场比赛的榜单截图摄于 2026 年 12 月 4 日。点击各项参赛作品，可查看设计流程和原始界面。
 
 | 比赛 | 成绩 | 参赛作品 |
 | --- | --- | --- |
@@ -16,6 +18,7 @@
 | [科学领航大师赛 · 内部出题赛](https://play.bohrium.com/questions/authoring-competition) | **第 20 名**，共 31 人上榜，综合质量分 67.8714 / 100 | [多尺度非晶硅构型生成题](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#science-pilot) |
 | [科研 Agent Harness 优化赛 · 文献研撰第一期](https://play.bohrium.com/competition/science-reliability) | 暂无个人排名 | [文献检索、证据记录与引用核对](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#literature-harness) |
 | [科学数据标注大赛](https://www.bohrium.com/competitions/53854561357?tab=introduce) | **铜奖** | [RXNParadigm 参赛设计](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#rxnparadigm) · [在线应用](https://rxnparadigm-7m55hf6bdtp8ufctedt9po.streamlit.app/) · [源码](https://github.com/cynara517/RXNParadigm) |
+| [2025 中国高校计算机大赛—智能交互创新赛](https://www.sc.sdu.edu.cn/info/1033/5243.htm) | 参赛作品 | [SCI 大救星 · 科研智能体设计](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#sci-rescue) · [扣子作品页](https://www.coze.cn/store/agent/7500567196163702795?bot_id=true) |
 
 <details>
 <summary>查看 Chem harness 的第 5 名榜单截图与架构</summary>
@@ -25,7 +28,7 @@
 ```mermaid
 flowchart TD
     A["Harbor 适配器 · 读取题目与交付要求"] --> B["离线经验库 · 匹配方法和脚本"]
-    B --> C["Agent 执行循环"]
+    B --> C["智能体执行循环"]
     C <-->|选择工具并返回结果| D["模型网关 · DeepSeek V4.1 Flash"]
     C <-->|运行计算并读回日志| E["任务工作环境"]
     C --> F["核对答案与交付文件"]
@@ -39,12 +42,9 @@ flowchart TD
 
 ## ChemWatch 工具与数据
 
-
-[English](README.md) | **简体中文**
-
 **公开的化学数据集与 benchmark 目录，以及可嵌入你自己 AI 的监测 skill。**
 
-[打开网页](https://cynara517.github.io/Cynarawatch/) · [公开目录 JSON](https://cynara517.github.io/Cynarawatch/data/catalog.json) · [Agent Skill](skills/chemwatch-monitor/SKILL.md)
+[打开网页](https://cynara517.github.io/Cynarawatch/?lang=zh) · [公开目录 JSON](https://cynara517.github.io/Cynarawatch/data/catalog.json) · [智能体技能](skills/chemwatch-monitor/SKILL.md)
 
 浏览网页、安装工具、读取目录都无需 ChatGPT 或 GitHub 登录。CLI只依赖Python 3.10+标准库；你的AI负责理解报告，运行和调度由你选择的harness或本地watcher承担。
 

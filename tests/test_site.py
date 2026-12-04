@@ -1,22 +1,40 @@
 """Checks for published navigation, assets and the reviewed bilingual copy."""
 import json
+import re
 import unittest
 from html.parser import HTMLParser
 from pathlib import Path
-from urllib.parse import urlsplit,unquote
+from urllib.parse import parse_qs, urlsplit, unquote
 ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
 class Page(HTMLParser):
     def __init__(self):
         super().__init__();self.links=[];self.shared=[];self.in_shared=False
+        self.entries=set()
     def handle_starttag(self,tag,attrs):
         attrs=dict(attrs)
+        if tag=='article' and 'id' in attrs:self.entries.add(attrs['id'])
         if tag=='header' and attrs.get('class')=='site-header':self.in_shared=True
         if self.in_shared and tag=='a':self.shared.append(attrs.get('href',''))
         self.links.extend(attrs[k] for k in ('src','href') if k in attrs)
     def handle_endtag(self,tag):
         if tag=='header':self.in_shared=False
 class SiteTests(unittest.TestCase):
+    def test_both_readmes_link_to_every_entry_in_their_own_language(self):
+        page = Page()
+        page.feed((DIST / 'competitions/index.html').read_text())
+        self.assertIn('sci-rescue', page.entries)
+        for name, lang in [('README.md', 'en'), ('README.zh-CN.md', 'zh')]:
+            urls = re.findall(r'\]\((https://cynara517\.github\.io/Cynarawatch/[^)]*)\)', (ROOT / name).read_text())
+            entries = set()
+            for url in urls:
+                target = urlsplit(url)
+                if target.path == '/Cynarawatch/' or target.path.endswith('.html'):
+                    self.assertEqual(parse_qs(target.query).get('lang'), [lang], url)
+                if target.path.endswith('/competitions/index.html') and target.fragment:
+                    entries.add(target.fragment)
+            self.assertEqual(entries, page.entries, name)
+
     def test_published_links_and_assets_exist(self):
         for path in DIST.rglob('*.html'):
             page=Page();page.feed(path.read_text())

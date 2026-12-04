@@ -26,7 +26,6 @@
         el.setAttribute(attr,language==='en'?english(saved[attr]):saved[attr]);
       }
     }
-    if(language==='en')document.title=document.title.replace('本科探索 · 研究的起点','Undergraduate explorations').replace('研究档案','Research story');
     window.carrySiteLanguage?.();
   };
 })();

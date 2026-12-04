@@ -5,10 +5,10 @@ ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
 def header(section,base=''):
  links = [
-  ('benchmarks', 'benchmarks/index.html', 'My Benchmarks', 'My Benchmarks'),
-  ('papers', 'papers/index.html', 'My Papers', 'My Papers'),
+  ('benchmarks', 'benchmarks/index.html', '我的评测', 'My Benchmarks'),
+  ('papers', 'papers/index.html', '我的论文', 'My Papers'),
   ('competitions', 'competitions/index.html', '我的比赛', 'My Competitions'),
-  ('chemwatch', 'chemwatch.html', 'ChemWatch', 'ChemWatch'),
+  ('chemwatch', 'chemwatch.html', '化学观测站', 'ChemWatch'),
  ]
  items = []
  for key, url, label, english in links:
@@ -23,13 +23,13 @@ def chrome(path,section,base='',subnav=''):
  s=re.sub(r'<nav class="section-nav".*?</nav>','',s,flags=re.S)
  if subnav:s=s.replace('</header>','</header>'+subnav,1)
  if 'site-nav.css' not in s:s=s.replace('</head>',f'<link rel="stylesheet" href="{base}site-nav.css"></head>')
- if 'site-nav.js' not in s:s=s.replace('</body>',f'<script src="{base}site-nav.js"></script></body>')
+ if 'site-nav.js' not in s:s=s.replace('</head>',f'<script src="{base}site-nav.js" defer></script></head>')
  path.write_text(s)
 subprocess.run([sys.executable,str(ROOT/'scripts/build_benchmarks.py')],check=True)
 for path in (DIST/'benchmarks').glob('*.html'):
  s=path.read_text().replace(' · ChemWatch',' · CynaraWatch').replace('ChemWatch / Shifan Chen','CynaraWatch / Shifan Chen')
  path.write_text(s);chrome(path,'benchmarks','../')
-chemnav='<nav class="section-nav" aria-label="ChemWatch"><a href="#overview" data-nav="overview" data-en="Overview">概览</a><a href="#catalog" data-nav="catalog" data-en="Catalog">数据目录</a><a href="#connect" data-nav="connect" data-en="Connect an agent">连接 Agent</a><a href="#method" data-nav="method" data-en="Methods">统计方法</a></nav>'
+chemnav='<nav class="section-nav" aria-label="化学观测站" data-en-aria="ChemWatch"><a href="#overview" data-nav="overview" data-en="Overview">概览</a><a href="#catalog" data-nav="catalog" data-en="Catalog">数据目录</a><a href="#connect" data-nav="connect" data-en="Connect an agent">连接智能体</a><a href="#method" data-nav="method" data-en="Methods">统计方法</a></nav>'
 chrome(DIST/'chemwatch.html','chemwatch',subnav=chemnav)
 papernav='<nav class="section-nav" aria-label="论文导航" data-en-aria="Paper navigation"><a href="#overview" data-en="Research overview">研究概览</a><a href="#publications" data-en="All publications">全部成果</a><a href="#undergraduate" data-en="Undergraduate explorations">本科探索</a><a href="#about" data-en="About & collaboration">关于与合作</a></nav>'
 chrome(DIST/'papers/index.html','papers','../',papernav)

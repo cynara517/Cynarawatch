@@ -4,35 +4,39 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#0c1525">
-  <meta name="description" content="陈诗凡的玻尔参赛作品、架构与榜单截图，以及科学数据标注大赛铜奖项目 RXNParadigm。" data-en-content="Shifan Chen’s Bohrium competition entries, architectures and leaderboard snapshots, and the bronze-winning RXNParadigm project.">
+  <meta name="description" content="陈诗凡的五项参赛作品，涵盖玻尔赛事、科学数据标注大赛与中国高校计算机大赛。查看比赛成绩、作品界面与设计思路。" data-en-content="Explore Shifan Chen’s five competition entries, including Bohrium challenges, the bronze-winning RXNParadigm app and a research assistant for the China Collegiate Computing Contest.">
   <title data-en="My Competitions · CynaraWatch">我的比赛 · CynaraWatch</title>
   <link rel="stylesheet" href="../home.css?v=6f5ed05059d1d7e5">
   <link rel="stylesheet" href="../site-nav.css?v=1ac3f4a7a3e6e7cc">
-  <link rel="stylesheet" href="competitions.css?v=dd27c6b1e3dc4af9">
+  <link rel="stylesheet" href="competitions.css?v=ed3bbe0350153c1f">
+  <script src="../i18n.js?v=cc3b4f6a13f3c870" defer blocking="render"></script>
+  <script src="../site-nav.js?v=2c5363c06dd28059" defer></script>
 </head>
 <body>
   <a class="skip" href="#main" data-en="Skip to content">跳转正文</a>
-  <header class="site-header"><a class="brand" href="../index.html"><span class="site-mark" aria-hidden="true">C·</span> CynaraWatch</a><nav aria-label="主导航" data-en-aria="Main navigation"><a href="../benchmarks/index.html">My Benchmarks</a><a href="../papers/index.html">My Papers</a><a href="../competitions/index.html" aria-current="page" data-en="My Competitions">我的比赛</a><a href="../chemwatch.html">ChemWatch</a></nav><div class="language-switch" role="group" aria-label="语言" data-en-aria="Language"><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div></header>
+  <header class="site-header"><a class="brand" href="../index.html"><span class="site-mark" aria-hidden="true">C·</span> CynaraWatch</a><nav aria-label="主导航" data-en-aria="Main navigation"><a href="../benchmarks/index.html" data-en="My Benchmarks">我的评测</a><a href="../papers/index.html" data-en="My Papers">我的论文</a><a href="../competitions/index.html" aria-current="page" data-en="My Competitions">我的比赛</a><a href="../chemwatch.html" data-en="ChemWatch">化学观测站</a></nav><div class="language-switch" role="group" aria-label="语言" data-en-aria="Language"><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div></header>
   <main id="main">
     <header class="competition-intro">
       <h1 data-en="My Competitions">我的比赛</h1>
-      <p class="lead" data-en="Scientific computing, benchmark design and literature research on Bohrium Playground, alongside my reaction-graph agent and feature-selection app.">在玻尔 Playground 做科学计算、出题和文献研撰，以及我为化学反应数据设计的智能体和应用。</p>
-      <p class="snapshot-date"><span data-en="Leaderboard snapshots">榜单截图</span> · <time datetime="2026-12-04" data-en="4 December 2026, Beijing time">2026 年 12 月 4 日，北京时间</time></p>
+      <p class="lead" data-en="On Bohrium I built a scientific computing agent, wrote a materials benchmark and designed a literature research workflow. I also designed an app for selecting chemical reaction features and helped build an assistant that takes a researcher from an initial question to manuscript preparation.">我在玻尔的三场比赛中做科学计算、设计材料赛题，也尝试让文献引用追溯到原文。我还把化学反应特征筛选做成了网页应用，并和队友一起设计了从选题到投稿的科研助手。</p>
+      <p class="snapshot-date"><span data-en="Bohrium leaderboard snapshots">玻尔榜单截图</span> · <time datetime="2026-12-04" data-en="4 December 2026, Beijing time">2026 年 12 月 4 日，北京时间</time></p>
     </header>
     <div class="competition-layout">
       <nav class="event-index" aria-label="按比赛跳转" data-en-aria="Jump to a competition">
-        <h2 data-en="Bohrium Playground">玻尔 Playground</h2>
+        <h2 data-en="Bohrium Playground">玻尔赛事</h2>
         <a href="#chem-harness" data-en="Scientific Harness">科学场景 Harness 赛</a>
         <a href="#science-pilot" data-en="Science Pilot">科学领航大师赛</a>
         <a href="#literature-harness" data-en="Literature Harness">文献研撰 Harness 赛</a>
         <h2 data-en="Scientific Data Annotation">科学数据标注大赛</h2>
         <a href="#rxnparadigm">RXNParadigm</a>
+        <h2 data-en="China Collegiate Computing Contest">中国高校计算机大赛</h2>
+        <a href="#sci-rescue" data-en="Intelligent Interaction Innovation · 2025">智能交互创新赛 · 2025</a>
       </nav>
       <div class="entries">
         <article id="chem-harness" aria-labelledby="chem-title">
           <header class="entry-heading">
             <div>
-              <p class="event-context" data-en="Bohrium Playground · Phase 2">玻尔 Playground · 第二阶段</p>
+              <p class="event-context" data-en="Bohrium Playground · Phase 2">玻尔赛事 · 第二阶段</p>
               <h2 id="chem-title" data-en="Scientific Harness Optimization">科学场景 Harness 优化赛</h2>
             </div>
             <div class="result">
@@ -52,7 +56,7 @@
           </figure>
           <figure class="evidence">
             <a href="assets/harness-2026-12-04.png"><img src="assets/harness-2026-12-04.png" width="1544" height="664" alt="玻尔科学场景 Harness 第二阶段官方榜单，陈诗凡列第 5 行，总分 0.4674。" data-en-alt="Official phase 2 leaderboard, with Shifan Chen in fifth place and a displayed score of 0.4674."></a>
-            <figcaption data-en="Official leaderboard. Shifan Chen appears in row 5. Scores are displayed to four decimal places.">官方榜单第 5 行为陈诗凡，网页显示的总分保留四位小数。</figcaption>
+            <figcaption data-en="Original leaderboard in Chinese. Row 5 shows Shifan Chen with a displayed score of 0.4674.">官方榜单第 5 行为陈诗凡，网页显示的总分保留四位小数。</figcaption>
           </figure>
           <div class="entry-links"><a href="https://play.bohrium.com/competition/harness" data-en="Competition website">比赛官网</a><a href="https://play.bohrium.com/leaderboard?c=harness&amp;ch=harness-45c4688b" data-en="Official leaderboard">官方排行榜</a></div>
         </article>
@@ -60,7 +64,7 @@
         <article id="science-pilot" aria-labelledby="pilot-title">
           <header class="entry-heading">
             <div>
-              <p class="event-context" data-en="Bohrium Playground · Internal task-authoring competition">玻尔 Playground · 内部出题赛</p>
+              <p class="event-context" data-en="Bohrium Playground · Internal task-authoring competition">玻尔赛事 · 内部出题赛</p>
               <h2 id="pilot-title" data-en="Science Pilot Competition">科学领航大师赛</h2>
             </div>
             <div class="result">
@@ -79,7 +83,7 @@
           </figure>
           <figure class="evidence">
             <a href="assets/science-pilot-2026-12-04.png"><img loading="lazy" src="assets/science-pilot-2026-12-04.png" width="1366" height="514" alt="科学领航大师赛官方榜单节选，陈诗凡排名第 20，综合质量分为 67.87142857142858。" data-en-alt="Excerpt from the official Science Pilot leaderboard. Shifan Chen is twentieth with a task quality score of 67.87142857142858."></a>
-            <figcaption data-en="Excerpt from the official author leaderboard, ranked by each author’s highest task quality score.">官方出题人榜单节选，按每人所提交版本中的最高综合质量分排名。</figcaption>
+            <figcaption data-en="Original leaderboard in Chinese. Authors are ranked by their best task quality score. Shifan Chen placed 20th with 67.8714 out of 100.">官方出题人榜单节选，按每人所提交版本中的最高综合质量分排名。</figcaption>
           </figure>
           <div class="entry-links"><a href="https://play.bohrium.com/questions/authoring-competition" data-en="Competition website">比赛官网</a><a href="https://play.bohrium.com/questions/authoring-competition#auth-leaderboard" data-en="Official leaderboard">官方排行榜</a></div>
         </article>
@@ -87,7 +91,7 @@
         <article id="literature-harness" aria-labelledby="literature-title">
           <header class="entry-heading">
             <div>
-              <p class="event-context" data-en="Bohrium Playground · Literature research and writing, round 1">玻尔 Playground · 文献研撰赛道第一期</p>
+              <p class="event-context" data-en="Bohrium Playground · Literature research and writing, round 1">玻尔赛事 · 文献研撰赛道第一期</p>
               <h2 id="literature-title" data-en="Research Agent Harness Optimization">科研 Agent Harness 优化赛</h2>
             </div>
             <div class="result pending">
@@ -106,7 +110,7 @@
           </figure>
           <figure class="evidence">
             <a href="assets/literature-board-2026-12-04.png"><img loading="lazy" src="assets/literature-board-2026-12-04.png" width="2200" height="472" alt="科研 Agent Harness 优化赛官方榜单概况，截图时共有 8 位上榜者。" data-en-alt="Official Research Agent Harness leaderboard overview showing eight ranked entrants at the time of capture."></a>
-            <figcaption data-en="Official leaderboard overview. My entry had no published score at the time of capture.">截图为赛事榜单概况。截图时，我的方案尚无公开成绩。</figcaption>
+            <figcaption data-en="Original leaderboard in Chinese. My entry had no published score when this screenshot was taken.">截图为赛事榜单概况。截图时，我的方案尚无公开成绩。</figcaption>
           </figure>
           <div class="entry-links"><a href="https://play.bohrium.com/competition/science-reliability" data-en="Competition website">比赛官网</a><a href="https://play.bohrium.com/leaderboard?c=science-reliability" data-en="Official leaderboard">官方排行榜</a></div>
         </article>
@@ -126,15 +130,48 @@
           </dl>
           <figure class="evidence app-evidence">
             <a href="assets/rxnselector-2026-12-04.png"><img loading="lazy" src="assets/rxnselector-2026-12-04.png" width="1600" height="1020" alt="RXNSelector 在线应用，可上传数据、载入范例并逐步检查特征筛选结果。" data-en-alt="RXNSelector’s live app, with dataset upload, a built-in example and step-by-step feature screening."></a>
-            <figcaption data-en="RXNSelector running on Streamlit.">RXNSelector 的 Streamlit 在线界面。</figcaption>
+            <figcaption data-en="RXNSelector on Streamlit. Users can upload a descriptor table or start with the built-in example.">RXNSelector 的在线界面。可以上传描述符表，也可以从内置示例开始筛选特征。</figcaption>
           </figure>
           <div class="entry-links"><a href="https://rxnparadigm-7m55hf6bdtp8ufctedt9po.streamlit.app/" data-en="Open the RXNSelector app">打开 RXNSelector 应用</a><a href="https://github.com/cynara517/RXNParadigm" data-en="Project source">项目源码</a><a href="https://www.bohrium.com/competitions/53854561357?tab=introduce" data-en="Competition website">比赛官网</a></div>
+        </article>
+
+        <article id="sci-rescue" aria-labelledby="sci-title">
+          <header class="entry-heading">
+            <div>
+              <p class="event-context" data-en="2025 China Collegiate Computing Contest · Fourth edition">2025 中国高校计算机大赛 · 第四届</p>
+              <h2 id="sci-title" data-en="Intelligent Interaction Innovation Competition">智能交互创新赛</h2>
+            </div>
+            <div class="result"><strong data-en="Competition entry">参赛作品</strong><span data-en="Research agent design">科研智能体设计</span></div>
+          </header>
+          <p data-en="I helped design the SCI Research Assistant on Coze. A researcher can start with a broad interest. The assistant asks follow-up questions, finds papers with traceable sources and helps turn the answers into a research plan. We built its knowledge base from more than 240 papers spanning over ten disciplines.">我参与设计了扣子上的科研智能体「SCI 大救星」。研究者可以从一个模糊的兴趣出发，通过几轮追问把选题说清楚，再带着有出处的文献去设计研究。团队用 240 余篇文献构建了覆盖十余个学科的知识库。</p>
+          <figure class="workflow">
+            <figcaption data-en="How the assistant supports a research project">从选题到投稿的设计流程</figcaption>
+            <ol>
+              <li><strong data-en="Clarify the question">多轮澄清选题</strong><span data-en="Ask about the research subject, scope and priorities until the researcher can confirm a specific question.">围绕研究对象、范围和关注重点追问，由研究者确认要解决的问题。</span></li>
+              <li><strong data-en="Find the literature">检索并整理文献</strong><span data-en="Search across academic sources, remove duplicates and return each paper’s title, authors, date and source.">汇总多个学术来源，去重后列出题名、作者、发表时间和出处。</span></li>
+              <li><strong data-en="Plan the study">设计研究方案</strong><span data-en="Use the question and relevant papers to suggest methods, variables and steps the researcher can assess.">结合选题和文献，提出可供研究者判断的方法、变量和实施步骤。</span></li>
+              <li><strong data-en="Prepare the manuscript">匹配期刊与润色</strong><span data-en="Suggest journals that fit the study, then revise the wording and citations for the target journal.">按研究主题筛选期刊，再结合目标期刊的风格调整行文与引用格式。</span></li>
+            </ol>
+          </figure>
+          <div class="project-figures">
+            <figure class="evidence">
+              <a href="assets/sci-rescue-interface.webp"><img loading="lazy" src="assets/sci-rescue-interface.webp" width="1638" height="1322" alt="SCI 大救星的对话首页，提供实验方案、期刊选择和查找文献三个提问入口。" data-en-alt="Original Chinese interface with starter questions on experimental design, journal selection and literature searches."></a>
+              <figcaption data-en="The original Chinese interface invites users to start with an experiment, a journal or a literature question.">手册中的对话首页。可以从设计实验、选择期刊或查找文献开始提问。</figcaption>
+            </figure>
+            <figure class="evidence">
+              <a href="assets/sci-rescue-workflow.png"><img loading="lazy" src="assets/sci-rescue-workflow.png" width="1328" height="703" alt="扣子文献检索工作流，从解析搜索参数到查询、整理和汇总结果。" data-en-alt="Original Coze workflow for parsing a query, searching for papers and combining the results."></a>
+              <figcaption data-en="The retrieval workflow from the project booklet. The Chinese diagram shows how a query reaches multiple search tools and how their results are combined.">手册中的文献检索工作流。查询参数分别送入检索工具，各路结果再汇总输出。</figcaption>
+            </figure>
+          </div>
+          <div class="entry-links">
+            <a href="https://www.coze.cn/store/agent/7500567196163702795?bot_id=true" data-en="Project on Coze (Chinese)">扣子作品页</a>
+            <a href="https://www.sc.sdu.edu.cn/info/1033/5243.htm" data-en="2025 competition overview (Chinese)">2025 年赛事介绍</a>
+            <a href="https://hci.oppo.com/" data-en="Original competition website (Chinese)">原赛事官网</a>
+          </div>
         </article>
       </div>
     </div>
   </main>
-  <footer><span>CynaraWatch · Shifan Chen</span><a href="https://github.com/cynara517/Cynarawatch" data-en="Website source">网站源码</a></footer>
-  <script src="../i18n.js?v=79ab72f5a24ca53f"></script>
-  <script src="../site-nav.js?v=d9831f5282550ac4"></script>
+  <footer><span data-en="CynaraWatch · Shifan Chen">CynaraWatch · 陈诗凡</span><a href="https://github.com/cynara517/Cynarawatch" data-en="Website source">网站源码</a></footer>
 </body>
 </html>

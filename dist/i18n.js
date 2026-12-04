@@ -1,13 +1,20 @@
 "use strict";
 const languageKey = "chemwatch-language";
 const supportedLanguage = lang => ["zh","en"].includes(lang);
-function initialLanguage() {
-  const requested=new URLSearchParams(location.search).get("lang");
-  if (supportedLanguage(requested)) return requested;
+function savedLanguage() {
   try {
     const saved=localStorage.getItem(languageKey);
     if (supportedLanguage(saved)) return saved;
   } catch {}
+  return null;
+}
+const requestedLanguage=new URLSearchParams(location.search).get("lang");
+const returningToPage=performance.getEntriesByType("navigation")[0]?.type==="back_forward";
+function initialLanguage() {
+  const saved=savedLanguage();
+  if (returningToPage && saved) return saved;
+  if (supportedLanguage(requestedLanguage)) return requestedLanguage;
+  if (saved) return saved;
   return navigator.language?.toLowerCase().startsWith("en") ? "en" : "zh";
 }
 
@@ -29,16 +36,25 @@ function translatePage() {
   }
   document.querySelectorAll("[data-lang]").forEach(button=>button.setAttribute("aria-pressed",String(button.dataset.lang===language)));
 }
-translatePage();
-for (const button of document.querySelectorAll("[data-lang]")) {
-  button.addEventListener("click",()=>{
-    if (language===button.dataset.lang) return;
-    language=button.dataset.lang;
-    const url=new URL(location.href);
-    url.searchParams.set("lang",language);
-    window.history.replaceState(null,"",url);
-    try { localStorage.setItem(languageKey,language); } catch {}
-    translatePage();
-    document.dispatchEvent(new Event("chemwatch-language"));
-  });
+function selectLanguage(next) {
+  const url=new URL(location.href);
+  if (url.searchParams.get("lang")!==next) {
+    url.searchParams.set("lang",next);
+    window.history.replaceState(window.history.state,"",url);
+  }
+  try { localStorage.setItem(languageKey,next); } catch {}
+  if (language===next) return;
+  language=next;
+  translatePage();
+  document.dispatchEvent(new Event("chemwatch-language"));
 }
+translatePage();
+if (returningToPage || supportedLanguage(requestedLanguage)) selectLanguage(language);
+for (const button of document.querySelectorAll("[data-lang]")) {
+  button.addEventListener("click",()=>selectLanguage(button.dataset.lang));
+}
+window.addEventListener("pageshow",event=>{
+  if (!event.persisted) return;
+  const saved=savedLanguage();
+  if (saved && saved!==language) selectLanguage(saved);
+});
