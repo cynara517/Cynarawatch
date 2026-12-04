@@ -1,4 +1,4 @@
-/* Keep language explicit across all three sections, even without local storage. */
+/* Keep language explicit across sections, even without local storage. */
 (()=>{
   window.carrySiteLanguage=()=>{
     for(const link of document.querySelectorAll('a[href]')){
@@ -9,6 +9,10 @@
       target.searchParams.set('lang',language);link.href=target.href;
     }
   };
-  carrySiteLanguage();
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', carrySiteLanguage, {once: true});
+  } else {
+    carrySiteLanguage();
+  }
   document.addEventListener('chemwatch-language',carrySiteLanguage);
 })();

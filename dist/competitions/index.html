@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0c1525">
+  <meta name="description" content="陈诗凡的玻尔参赛作品、架构与榜单截图，以及科学数据标注大赛铜奖项目 RXNParadigm。" data-en-content="Shifan Chen’s Bohrium competition entries, architectures and leaderboard snapshots, and the bronze-winning RXNParadigm project.">
+  <title data-en="My Competitions · CynaraWatch">我的比赛 · CynaraWatch</title>
+  <link rel="stylesheet" href="../home.css?v=6f5ed05059d1d7e5">
+  <link rel="stylesheet" href="../site-nav.css?v=1ac3f4a7a3e6e7cc">
+  <link rel="stylesheet" href="competitions.css?v=dd27c6b1e3dc4af9">
+</head>
+<body>
+  <a class="skip" href="#main" data-en="Skip to content">跳转正文</a>
+  <header class="site-header"><a class="brand" href="../index.html"><span class="site-mark" aria-hidden="true">C·</span> CynaraWatch</a><nav aria-label="主导航" data-en-aria="Main navigation"><a href="../benchmarks/index.html">My Benchmarks</a><a href="../papers/index.html">My Papers</a><a href="../competitions/index.html" aria-current="page" data-en="My Competitions">我的比赛</a><a href="../chemwatch.html">ChemWatch</a></nav><div class="language-switch" role="group" aria-label="语言" data-en-aria="Language"><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div></header>
+  <main id="main">
+    <header class="competition-intro">
+      <h1 data-en="My Competitions">我的比赛</h1>
+      <p class="lead" data-en="Scientific computing, benchmark design and literature research on Bohrium Playground, alongside my reaction-graph agent and feature-selection app.">在玻尔 Playground 做科学计算、出题和文献研撰，以及我为化学反应数据设计的智能体和应用。</p>
+      <p class="snapshot-date"><span data-en="Leaderboard snapshots">榜单截图</span> · <time datetime="2026-12-04" data-en="4 December 2026, Beijing time">2026 年 12 月 4 日，北京时间</time></p>
+    </header>
+    <div class="competition-layout">
+      <nav class="event-index" aria-label="按比赛跳转" data-en-aria="Jump to a competition">
+        <h2 data-en="Bohrium Playground">玻尔 Playground</h2>
+        <a href="#chem-harness" data-en="Scientific Harness">科学场景 Harness 赛</a>
+        <a href="#science-pilot" data-en="Science Pilot">科学领航大师赛</a>
+        <a href="#literature-harness" data-en="Literature Harness">文献研撰 Harness 赛</a>
+        <h2 data-en="Scientific Data Annotation">科学数据标注大赛</h2>
+        <a href="#rxnparadigm">RXNParadigm</a>
+      </nav>
+      <div class="entries">
+        <article id="chem-harness" aria-labelledby="chem-title">
+          <header class="entry-heading">
+            <div>
+              <p class="event-context" data-en="Bohrium Playground · Phase 2">玻尔 Playground · 第二阶段</p>
+              <h2 id="chem-title" data-en="Scientific Harness Optimization">科学场景 Harness 优化赛</h2>
+            </div>
+            <div class="result">
+              <strong data-en="5th place">第 5 名</strong>
+              <span data-en="42 ranked · Mean reward 0.467369 / 1">42 人上榜 · 平均得分 0.467369 / 1</span>
+            </div>
+          </header>
+          <p data-en="I built Chem harness to let a scientific agent reuse methods and scripts from earlier projects. In the ranked C15 version, DeepSeek V4.1 Flash picks the next tool action, reads the result, then decides whether to keep computing or deliver the answer. The leaderboard averages the normalized scores of 100 tasks.">我把以前科研项目里积累的方法和脚本整理进 Chem harness。上榜的 C15 版让 DeepSeek V4.1 Flash 根据题面选择工具，读回计算结果，再决定继续求解还是交付。榜单成绩取 100 道题归一化得分的平均值。</p>
+          <figure class="workflow">
+            <figcaption data-en="Chem harness · C15 architecture">Chem harness · C15 架构</figcaption>
+            <ol>
+              <li><strong data-en="Task setup">任务接入</strong><span data-en="The Harbor adapter starts a task workspace and reads the instructions.">Harbor 适配器启动独立工作环境，读取题目与交付要求。</span></li>
+              <li><strong data-en="Offline retrieval">离线经验检索</strong><span data-en="Match task signatures or use BM25 to retrieve methods, scripts and known pitfalls.">按题面标识或 BM25 检索相关方法、脚本和易错点。</span></li>
+              <li><strong data-en="Model–tool loop">模型与工具循环</strong><span data-en="The executor runs commands and returns summaries and log paths to the model.">执行器运行计算，把结果摘要和日志位置交回模型。</span></li>
+              <li><strong data-en="Delivery checks">交付检查</strong><span data-en="Inspect required files and answer consistency, then return missing items for repair.">清点必需文件、检查答案一致性，缺项返回执行环节补齐。</span></li>
+            </ol>
+          </figure>
+          <figure class="evidence">
+            <a href="assets/harness-2026-12-04.png"><img src="assets/harness-2026-12-04.png" width="1544" height="664" alt="玻尔科学场景 Harness 第二阶段官方榜单，陈诗凡列第 5 行，总分 0.4674。" data-en-alt="Official phase 2 leaderboard, with Shifan Chen in fifth place and a displayed score of 0.4674."></a>
+            <figcaption data-en="Official leaderboard. Shifan Chen appears in row 5. Scores are displayed to four decimal places.">官方榜单第 5 行为陈诗凡，网页显示的总分保留四位小数。</figcaption>
+          </figure>
+          <div class="entry-links"><a href="https://play.bohrium.com/competition/harness" data-en="Competition website">比赛官网</a><a href="https://play.bohrium.com/leaderboard?c=harness&amp;ch=harness-45c4688b" data-en="Official leaderboard">官方排行榜</a></div>
+        </article>
+
+        <article id="science-pilot" aria-labelledby="pilot-title">
+          <header class="entry-heading">
+            <div>
+              <p class="event-context" data-en="Bohrium Playground · Internal task-authoring competition">玻尔 Playground · 内部出题赛</p>
+              <h2 id="pilot-title" data-en="Science Pilot Competition">科学领航大师赛</h2>
+            </div>
+            <div class="result">
+              <strong data-en="20th place">第 20 名</strong>
+              <span data-en="31 ranked · Task quality 67.8714 / 100">31 人上榜 · 题目综合质量分 67.8714 / 100</span>
+            </div>
+          </header>
+          <p data-en="I designed a materials benchmark around a question about amorphous silicon. Can a solver start from a 216-atom example and generate 512-atom structures at two different temperatures and densities? The leaderboard measures the quality of the question and its evaluation design.">我用非晶硅设计了一道材料科学题。只给出一个 216 原子的示例，求解器能否在两组不同的温度和密度下，生成符合物理约束的 512 原子构型？榜单衡量的是这道题及其评价方法的质量。</p>
+          <figure class="workflow">
+            <figcaption data-en="Amorphous-silicon benchmark design">非晶硅构型生成题的设计</figcaption>
+            <ol>
+              <li><strong data-en="Public example">公开示例</strong><span data-en="Provide a small periodic cell, the interaction potential and the target conditions.">提供小尺寸周期晶胞、相互作用势和目标工况。</span></li>
+              <li><strong data-en="Two ensembles">两组构型</strong><span data-en="Generate sets of larger cells under both conditions to capture structural variation.">求解器在两种工况下各生成一组大晶胞，保留结构差异。</span></li>
+              <li><strong data-en="Independent verifier">独立评分</strong><span data-en="Compare local environments, ring statistics and long-wavelength density fluctuations with held-out simulations.">用独立模拟作参照，检验局域环境、成键环分布和长波密度起伏。</span></li>
+            </ol>
+          </figure>
+          <figure class="evidence">
+            <a href="assets/science-pilot-2026-12-04.png"><img loading="lazy" src="assets/science-pilot-2026-12-04.png" width="1366" height="514" alt="科学领航大师赛官方榜单节选，陈诗凡排名第 20，综合质量分为 67.87142857142858。" data-en-alt="Excerpt from the official Science Pilot leaderboard. Shifan Chen is twentieth with a task quality score of 67.87142857142858."></a>
+            <figcaption data-en="Excerpt from the official author leaderboard, ranked by each author’s highest task quality score.">官方出题人榜单节选，按每人所提交版本中的最高综合质量分排名。</figcaption>
+          </figure>
+          <div class="entry-links"><a href="https://play.bohrium.com/questions/authoring-competition" data-en="Competition website">比赛官网</a><a href="https://play.bohrium.com/questions/authoring-competition#auth-leaderboard" data-en="Official leaderboard">官方排行榜</a></div>
+        </article>
+
+        <article id="literature-harness" aria-labelledby="literature-title">
+          <header class="entry-heading">
+            <div>
+              <p class="event-context" data-en="Bohrium Playground · Literature research and writing, round 1">玻尔 Playground · 文献研撰赛道第一期</p>
+              <h2 id="literature-title" data-en="Research Agent Harness Optimization">科研 Agent Harness 优化赛</h2>
+            </div>
+            <div class="result pending">
+              <strong data-en="Unranked">暂无个人排名</strong>
+              <span data-en="As of 4 December 2026">截至 2026 年 12 月 4 日</span>
+            </div>
+          </header>
+          <p data-en="For this track, I designed a literature workflow that keeps the source text behind each citation. A reader can follow a claim in the report back to the paper or public document the agent actually retrieved.">我为这条赛道设计了能把引用追溯到原文的研撰流程。读者可以从报告中的一条论断，找到智能体实际检索和阅读过的论文或公开资料。</p>
+          <figure class="workflow">
+            <figcaption data-en="Literature research workflow">文献研撰架构</figcaption>
+            <ol>
+              <li><strong data-en="Find sources">检索来源</strong><span data-en="Search Crossref, OpenAlex and Europe PMC for relevant publications.">从 Crossref、OpenAlex 和 Europe PMC 检索相关文献。</span></li>
+              <li><strong data-en="Keep the evidence">保存依据</strong><span data-en="Store the excerpt, bibliographic details and source URL under one reference ID.">为摘录、书目信息和来源网址分配同一个来源编号。</span></li>
+              <li><strong data-en="Check citations">核对引用</strong><span data-en="Resolve the report’s citation markers against the source library before rendering the references.">用来源库核对正文引用编号，再生成参考文献与报告。</span></li>
+            </ol>
+          </figure>
+          <figure class="evidence">
+            <a href="assets/literature-board-2026-12-04.png"><img loading="lazy" src="assets/literature-board-2026-12-04.png" width="2200" height="472" alt="科研 Agent Harness 优化赛官方榜单概况，截图时共有 8 位上榜者。" data-en-alt="Official Research Agent Harness leaderboard overview showing eight ranked entrants at the time of capture."></a>
+            <figcaption data-en="Official leaderboard overview. My entry had no published score at the time of capture.">截图为赛事榜单概况。截图时，我的方案尚无公开成绩。</figcaption>
+          </figure>
+          <div class="entry-links"><a href="https://play.bohrium.com/competition/science-reliability" data-en="Competition website">比赛官网</a><a href="https://play.bohrium.com/leaderboard?c=science-reliability" data-en="Official leaderboard">官方排行榜</a></div>
+        </article>
+
+        <article id="rxnparadigm" aria-labelledby="rxn-title">
+          <header class="entry-heading">
+            <div>
+              <p class="event-context" data-en="2026 · Co-organized by DP Technology">2026 · 深势科技等联合主办</p>
+              <h2 id="rxn-title" data-en="Scientific Data Annotation Competition">科学数据标注大赛</h2>
+            </div>
+            <div class="result bronze"><strong data-en="Bronze award">铜奖</strong><span>RXNParadigm</span></div>
+          </header>
+          <p data-en="How can a table of chemical descriptors become a reaction graph with useful features on each node? I presented the agent behind RXNParadigm and built an interactive app for exploring and selecting those features.">怎样把一张化学描述符表变成一张反应图，并为每个节点留下有用的特征？我在这次比赛中介绍了为此设计的 RXNParadigm 智能体，也把特征筛选做成了可以直接操作的网页应用。</p>
+          <dl class="rxn-modules">
+            <div><dt data-en="RXNGrapher · Graph construction">RXNGrapher · 反应构图</dt><dd data-en="Use reaction SMILES and DFT descriptors to represent bonds within molecules and relationships between reaction components.">结合反应 SMILES 和密度泛函理论（DFT）描述符，表示分子内部的连接和不同反应组分之间的关系。</dd></div>
+            <div><dt data-en="RXNSelector · Feature selection">RXNSelector · 特征筛选</dt><dd data-en="Upload a descriptor table or load the example. Inspect correlations, mutual information and dependencies, then export the selected features.">上传描述符表或载入范例，逐步查看相关性、互信息和变量依赖关系，导出筛选后的特征。</dd></div>
+          </dl>
+          <figure class="evidence app-evidence">
+            <a href="assets/rxnselector-2026-12-04.png"><img loading="lazy" src="assets/rxnselector-2026-12-04.png" width="1600" height="1020" alt="RXNSelector 在线应用，可上传数据、载入范例并逐步检查特征筛选结果。" data-en-alt="RXNSelector’s live app, with dataset upload, a built-in example and step-by-step feature screening."></a>
+            <figcaption data-en="RXNSelector running on Streamlit.">RXNSelector 的 Streamlit 在线界面。</figcaption>
+          </figure>
+          <div class="entry-links"><a href="https://rxnparadigm-7m55hf6bdtp8ufctedt9po.streamlit.app/" data-en="Open the RXNSelector app">打开 RXNSelector 应用</a><a href="https://github.com/cynara517/RXNParadigm" data-en="Project source">项目源码</a><a href="https://www.bohrium.com/competitions/53854561357?tab=introduce" data-en="Competition website">比赛官网</a></div>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer><span>CynaraWatch · Shifan Chen</span><a href="https://github.com/cynara517/Cynarawatch" data-en="Website source">网站源码</a></footer>
+  <script src="../i18n.js?v=79ab72f5a24ca53f"></script>
+  <script src="../site-nav.js?v=d9831f5282550ac4"></script>
+</body>
+</html>

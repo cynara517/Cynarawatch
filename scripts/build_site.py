@@ -1,11 +1,21 @@
-"""Assemble CynaraWatch's shared navigation and reviewed bilingual paper copy."""
+"""Assemble CynaraWatch's shared navigation and bilingual portfolio pages."""
 from pathlib import Path
 import json,re,subprocess,sys
 ROOT=Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'
 def header(section,base=''):
- links=[('benchmarks','benchmarks/index.html','My Benchmarks'),('papers','papers/index.html','My Papers'),('chemwatch','chemwatch.html','ChemWatch')]
- nav=''.join(f'<a href="{base}{url}"'+(' aria-current="page"' if key==section else '')+f'>{label}</a>' for key,url,label in links)
+ links = [
+  ('benchmarks', 'benchmarks/index.html', 'My Benchmarks', 'My Benchmarks'),
+  ('papers', 'papers/index.html', 'My Papers', 'My Papers'),
+  ('competitions', 'competitions/index.html', '我的比赛', 'My Competitions'),
+  ('chemwatch', 'chemwatch.html', 'ChemWatch', 'ChemWatch'),
+ ]
+ items = []
+ for key, url, label, english in links:
+  current = ' aria-current="page"' if key == section else ''
+  translation = f' data-en="{english}"' if label != english else ''
+  items.append(f'<a href="{base}{url}"{current}{translation}>{label}</a>')
+ nav = ''.join(items)
  return f'<header class="site-header"><a class="brand" href="{base}index.html"><span class="site-mark" aria-hidden="true">C·</span> CynaraWatch</a><nav aria-label="主导航" data-en-aria="Main navigation">{nav}</nav><div class="language-switch" role="group" aria-label="语言" data-en-aria="Language"><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div></header>'
 def chrome(path,section,base='',subnav=''):
  s=path.read_text()
@@ -24,6 +34,9 @@ chrome(DIST/'chemwatch.html','chemwatch',subnav=chemnav)
 papernav='<nav class="section-nav" aria-label="论文导航" data-en-aria="Paper navigation"><a href="#overview" data-en="Research overview">研究概览</a><a href="#publications" data-en="All publications">全部成果</a><a href="#undergraduate" data-en="Undergraduate explorations">本科探索</a><a href="#about" data-en="About & collaboration">关于与合作</a></nav>'
 chrome(DIST/'papers/index.html','papers','../',papernav)
 (DIST/'index.html').write_text((ROOT/'content/home.html').read_text().replace('<!-- SITE_HEADER -->',header('home')))
+competitions = (ROOT / 'content/competitions.html').read_text()
+(DIST / 'competitions').mkdir(exist_ok=True)
+(DIST / 'competitions/index.html').write_text(competitions.replace('<!-- SITE_HEADER -->', header('competitions', '../')))
 translations=json.loads((ROOT/'content/papers-translations.json').read_text())
 (DIST/'papers/translations.js').write_text('window.paperEnglish = '+json.dumps(translations,ensure_ascii=False,indent=2)+';\n')
-print('Built CynaraWatch navigation, home and bilingual papers.')
+print('Built CynaraWatch navigation and bilingual portfolio pages.')

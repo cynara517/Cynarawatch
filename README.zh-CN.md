@@ -1,10 +1,41 @@
 # CynaraWatch · Shifan Chen
 
-中英文研究主页，包含 **My Benchmarks、My Papers、ChemWatch** 三个栏目。现有仓库地址、数据接口、CLI 和监测技能继续可用。
+陈诗凡的中英文研究主页，包含 **My Benchmarks、My Papers、我的比赛和 ChemWatch**。现有仓库地址、数据接口、CLI 和监测技能继续可用。
 
-[访问总站](https://cynara517.github.io/Cynarawatch/) · [评测设计](https://cynara517.github.io/Cynarawatch/benchmarks/index.html) · [我的论文](https://cynara517.github.io/Cynarawatch/papers/index.html) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html)
+[访问总站](https://cynara517.github.io/Cynarawatch/) · [评测设计](https://cynara517.github.io/Cynarawatch/benchmarks/index.html) · [我的论文](https://cynara517.github.io/Cynarawatch/papers/index.html) · [我的比赛](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html)
 
 运行 `python3 scripts/build_site.py` 生成共享导航与中英文页面。论文译文位于 `content/papers-translations.json`，中文叙述位于 `dist/papers/app.js`。论文图片保留各自来源许可，见 `dist/papers/assets/ATTRIBUTION.md`。
+
+## 我的比赛
+
+玻尔 Playground 的名次取自 2026 年 12 月 4 日官方榜单。点击作品名可查看设计架构和当天的截图。
+
+| 比赛 | 成绩 | 参赛作品 |
+| --- | --- | --- |
+| [科学场景 Harness 优化赛 · 第二阶段](https://play.bohrium.com/competition/harness) | **第 5 名**，共 42 人上榜，平均得分 0.467369 / 1 | [Chem harness · C15](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#chem-harness) |
+| [科学领航大师赛 · 内部出题赛](https://play.bohrium.com/questions/authoring-competition) | **第 20 名**，共 31 人上榜，综合质量分 67.8714 / 100 | [多尺度非晶硅构型生成题](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#science-pilot) |
+| [科研 Agent Harness 优化赛 · 文献研撰第一期](https://play.bohrium.com/competition/science-reliability) | 暂无个人排名 | [文献检索、证据记录与引用核对](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#literature-harness) |
+| [科学数据标注大赛](https://www.bohrium.com/competitions/53854561357?tab=introduce) | **铜奖** | [RXNParadigm 参赛设计](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh#rxnparadigm) · [在线应用](https://rxnparadigm-7m55hf6bdtp8ufctedt9po.streamlit.app/) · [源码](https://github.com/cynara517/RXNParadigm) |
+
+<details>
+<summary>查看 Chem harness 的第 5 名榜单截图与架构</summary>
+
+![玻尔第二阶段官方榜单，陈诗凡第 5 名](dist/competitions/assets/harness-2026-12-04.png)
+
+```mermaid
+flowchart TD
+    A["Harbor 适配器 · 读取题目与交付要求"] --> B["离线经验库 · 匹配方法和脚本"]
+    B --> C["Agent 执行循环"]
+    C <-->|选择工具并返回结果| D["模型网关 · DeepSeek V4.1 Flash"]
+    C <-->|运行计算并读回日志| E["任务工作环境"]
+    C --> F["核对答案与交付文件"]
+    F -->|缺项| C
+    F -->|完成| G["平台独立评分"]
+```
+
+[查看官方排行榜](https://play.bohrium.com/leaderboard?c=harness&ch=harness-45c4688b)
+
+</details>
 
 ## ChemWatch 工具与数据
 

@@ -24,11 +24,11 @@ class SiteTests(unittest.TestCase):
                 u=urlsplit(link)
                 if u.scheme or u.netloc or not u.path:continue
                 self.assertTrue((path.parent/unquote(u.path)).exists(),f'{path}: {link}')
-    def test_three_sections_remain_reachable_from_each_page(self):
+    def test_portfolio_sections_are_reachable_from_each_page(self):
         for path in DIST.rglob('*.html'):
             page=Page();page.feed(path.read_text())
             targets={(path.parent/urlsplit(link).path).resolve() for link in page.shared}
-            for dest in ['index.html','benchmarks/index.html','papers/index.html','chemwatch.html']:
+            for dest in ['index.html','benchmarks/index.html','papers/index.html','competitions/index.html','chemwatch.html']:
                 self.assertIn((DIST/dest).resolve(),targets,str(path))
     def test_public_copy_and_image_provenance(self):
         copy=json.loads((ROOT/'content/papers-translations.json').read_text())
