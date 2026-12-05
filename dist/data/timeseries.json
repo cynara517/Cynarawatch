@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T06:21:16.547612Z",
+  "checked_at": "2026-12-05T09:59:10.646547Z",
   "errors": [],
   "publications": {
     "dataset": {
@@ -3081,7 +3081,7 @@
       },
       {
         "year": 2025,
-        "annual": 371,
+        "annual": 370,
         "partial": false,
         "sources": [
           {
@@ -3089,11 +3089,11 @@
             "url": "https://api.datacite.org/dois?client-id=ethz.marvel&resource-type-id=dataset&page%5Bsize%5D=25&query=publicationYear%3A2025"
           }
         ],
-        "total": 2440
+        "total": 2439
       },
       {
         "year": 2026,
-        "annual": 379,
+        "annual": 386,
         "partial": true,
         "sources": [
           {
@@ -3101,9 +3101,9 @@
             "url": "https://api.datacite.org/dois?client-id=ethz.marvel&resource-type-id=dataset&page%5Bsize%5D=25&query=publicationYear%3A2026"
           }
         ],
-        "total": 2819
+        "total": 2825
       }
     ],
-    "as_of": "2026-12-04T06:21:25.573137Z"
+    "as_of": "2026-12-05T09:59:15.191536Z"
   }
 }
