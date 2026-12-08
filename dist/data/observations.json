@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-07T10:48:15.165602Z",
+  "checked_at": "2026-12-08T12:38:14.735825Z",
   "items": [
     {
       "id": "uspto-full",
@@ -84,9 +84,9 @@
     },
     {
       "id": "matbench",
-      "revision": "452090053f86ba2bdc3c949bebcdab8f57b5cde7",
-      "url": "https://github.com/materialsproject/matbench/commit/452090053f86ba2bdc3c949bebcdab8f57b5cde7",
-      "upstream_date": "2026-12-03T11:35:25Z",
+      "revision": "7e8cb8848c8693680e2f2befd7252dff6353e0ce",
+      "url": "https://github.com/materialsproject/matbench/commit/7e8cb8848c8693680e2f2befd7252dff6353e0ce",
+      "upstream_date": "2026-12-07T11:10:37Z",
       "signal": "repository_change",
       "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
     },
@@ -384,6 +384,18 @@
     }
   ],
   "events": [
+    {
+      "id": "matbench",
+      "name": "Matbench",
+      "observation": {
+        "revision": "7e8cb8848c8693680e2f2befd7252dff6353e0ce",
+        "url": "https://github.com/materialsproject/matbench/commit/7e8cb8848c8693680e2f2befd7252dff6353e0ce",
+        "upstream_date": "2026-12-07T11:10:37Z",
+        "signal": "repository_change",
+        "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
+      },
+      "observed_at": "2026-12-08T12:38:14.735825Z"
+    },
     {
       "id": "ord",
       "name": "Open Reaction Database",
