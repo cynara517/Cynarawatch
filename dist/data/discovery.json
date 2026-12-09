@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T12:48:54.102070Z",
+  "checked_at": "2026-12-09T14:10:57.050802Z",
   "limit_per_query": 5,
   "feeds": {
     "papers/chemistry-ai": {
@@ -32,12 +32,13 @@
           "url": "https://europepmc.org/article/MED/43138376",
           "date": "2026-12-04"
         }
-      ]
+      ],
+      "error": "The read operation timed out"
     },
     "papers/retrosynthesis": {
-      "query": "TITLE_ABS:\"retrosynthesis\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-08 TO 2026-12-08]",
-      "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22retrosynthesis%22+AND+%28TITLE_ABS%3Adataset+OR+TITLE_ABS%3Abenchmark%29+AND+FIRST_PDATE%3A%5B2025-12-08+TO+2026-12-08%5D&format=json&pageSize=5&sort=FIRST_PDATE_D+desc",
-      "last_success": "2026-12-08T12:38:28.748824Z",
+      "query": "TITLE_ABS:\"retrosynthesis\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-09 TO 2026-12-09]",
+      "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22retrosynthesis%22+AND+%28TITLE_ABS%3Adataset+OR+TITLE_ABS%3Abenchmark%29+AND+FIRST_PDATE%3A%5B2025-12-09+TO+2026-12-09%5D&format=json&pageSize=5&sort=FIRST_PDATE_D+desc",
+      "last_success": "2026-12-09T13:59:20.657314Z",
       "items": [
         {
           "title": "Deep learning directed synthesis of fluid ferroelectric materials.",
@@ -96,12 +97,13 @@
           "url": "https://europepmc.org/article/MED/42575946",
           "date": "2026-08-10"
         }
-      ]
+      ],
+      "error": "The read operation timed out"
     },
     "papers/materials": {
-      "query": "TITLE_ABS:\"materials property\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-08 TO 2026-12-08]",
-      "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22materials+property%22+AND+%28TITLE_ABS%3Adataset+OR+TITLE_ABS%3Abenchmark%29+AND+FIRST_PDATE%3A%5B2025-12-08+TO+2026-12-08%5D&format=json&pageSize=5&sort=FIRST_PDATE_D+desc",
-      "last_success": "2026-12-08T12:38:47.262411Z",
+      "query": "TITLE_ABS:\"materials property\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-09 TO 2026-12-09]",
+      "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22materials+property%22+AND+%28TITLE_ABS%3Adataset+OR+TITLE_ABS%3Abenchmark%29+AND+FIRST_PDATE%3A%5B2025-12-09+TO+2026-12-09%5D&format=json&pageSize=5&sort=FIRST_PDATE_D+desc",
+      "last_success": "2026-12-09T13:59:51.552633Z",
       "items": [
         {
           "title": "Describing materials via interpretable machine learning: the example of superconductivity.",
@@ -155,7 +157,8 @@
           "url": "https://europepmc.org/article/MED/42008916",
           "date": "2026-04-17"
         }
-      ]
+      ],
+      "error": "The read operation timed out"
     },
     "papers/free-energy": {
       "query": "TITLE_ABS:\"free energy\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-08 TO 2026-12-08]",
@@ -187,7 +190,8 @@
           "url": "https://europepmc.org/article/PPR/PPR1380169",
           "date": "2026-11-27"
         }
-      ]
+      ],
+      "error": "The read operation timed out"
     },
     "papers/selectivity": {
       "query": "TITLE_ABS:\"enantioselectivity\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-08 TO 2026-12-08]",
@@ -219,7 +223,8 @@
           "url": "https://europepmc.org/article/MED/41540626",
           "date": "2026-01-15"
         }
-      ]
+      ],
+      "error": "The read operation timed out"
     },
     "papers/penicillin": {
       "query": "TITLE_ABS:\"penicillin fermentation\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-08 TO 2026-12-08]",
@@ -236,13 +241,15 @@
           "url": "https://europepmc.org/article/MED/41789888",
           "date": "2026-03-19"
         }
-      ]
+      ],
+      "error": "The read operation timed out"
     },
     "papers/erythromycin": {
       "query": "TITLE_ABS:\"erythromycin fermentation\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-08 TO 2026-12-08]",
       "query_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=TITLE_ABS%3A%22erythromycin+fermentation%22+AND+%28TITLE_ABS%3Adataset+OR+TITLE_ABS%3Abenchmark%29+AND+FIRST_PDATE%3A%5B2025-12-08+TO+2026-12-08%5D&format=json&pageSize=5&sort=FIRST_PDATE_D+desc",
       "last_success": "2026-12-08T12:39:19.468396Z",
-      "items": []
+      "items": [],
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     "papers/bioactivity": {
       "query": "TITLE_ABS:\"bioactivity\" AND (TITLE_ABS:dataset OR TITLE_ABS:benchmark) AND FIRST_PDATE:[2025-12-08 TO 2026-12-08]",
@@ -274,18 +281,19 @@
           "url": "https://europepmc.org/article/MED/43102565",
           "date": "2026-11-27"
         }
-      ]
+      ],
+      "error": "HTTP Error 503: Service Temporarily Unavailable"
     },
     "crossref/chemistry-ai": {
       "query": "chemistry dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=chemistry+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:26.072422Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=chemistry+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:58:44.958295Z",
       "items": []
     },
     "crossref/retrosynthesis": {
       "query": "retrosynthesis dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=retrosynthesis+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:29.058488Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=retrosynthesis+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:58:50.041465Z",
       "items": [
         {
           "title": "Digitalizing Manufacturing Chemistry Targets: A Benchmark for Retrosynthesis Tools",
@@ -311,14 +319,14 @@
     },
     "crossref/coupling": {
       "query": "cross-coupling dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=cross-coupling+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:32.949294Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=cross-coupling+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:58:57.621692Z",
       "items": []
     },
     "crossref/materials": {
       "query": "materials property dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=materials+property+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:37.226531Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=materials+property+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:59:04.162866Z",
       "items": [
         {
           "title": "Machine learning benchmark for compositional materials screening: Feature redundancy, cross-property generalization, and standalone executable deployment",
@@ -334,14 +342,14 @@
     },
     "crossref/yield": {
       "query": "reaction yield dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=reaction+yield+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:41.433899Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=reaction+yield+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:59:11.556491Z",
       "items": []
     },
     "crossref/free-energy": {
       "query": "free energy dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=free+energy+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:45.586732Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=free+energy+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:59:17.765831Z",
       "items": [
         {
           "title": "Backpropagation-Free Continual Learning: A Unified Energy-Based Framework, Reproducible Benchmark, and Open Challenges",
@@ -357,26 +365,26 @@
     },
     "crossref/selectivity": {
       "query": "enantioselectivity dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=enantioselectivity+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:49.555248Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=enantioselectivity+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:59:23.584065Z",
       "items": []
     },
     "crossref/penicillin": {
       "query": "penicillin fermentation dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=penicillin+fermentation+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:53.594557Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=penicillin+fermentation+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:59:29.118490Z",
       "items": []
     },
     "crossref/erythromycin": {
       "query": "erythromycin fermentation dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=erythromycin+fermentation+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:38:57.245406Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=erythromycin+fermentation+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:59:35.451813Z",
       "items": []
     },
     "crossref/bioactivity": {
       "query": "bioactivity dataset benchmark",
-      "query_url": "https://api.crossref.org/works?query.bibliographic=bioactivity+dataset+benchmark&filter=from-pub-date%3A2025-12-08%2Cuntil-pub-date%3A2026-12-08&rows=30&select=DOI%2Ctitle%2Cpublished",
-      "last_success": "2026-12-08T12:39:02.512322Z",
+      "query_url": "https://api.crossref.org/works?query.bibliographic=bioactivity+dataset+benchmark&filter=from-pub-date%3A2025-12-09%2Cuntil-pub-date%3A2026-12-09&rows=30&select=DOI%2Ctitle%2Cpublished",
+      "last_success": "2026-12-09T13:59:40.324095Z",
       "items": [
         {
           "title": "Do Frozen SMILES Foundation Embeddings Beat Fingerprints? A Split- and Low-Data Benchmark on ADMET and CNS Bioactivity Tasks",
@@ -388,14 +396,25 @@
     "github/chemistry-ai": {
       "query": "\"chemistry\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22chemistry%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:23.565742Z",
-      "items": []
+      "last_success": "2026-12-09T13:58:40.662608Z",
+      "items": [
+        {
+          "title": "biodatum/atoms",
+          "url": "https://github.com/biodatum/atoms",
+          "date": "2026-12-09T13:17:01Z"
+        }
+      ]
     },
     "github/retrosynthesis": {
       "query": "\"retrosynthesis\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22retrosynthesis%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:25.444006Z",
+      "last_success": "2026-12-09T13:58:42.557565Z",
       "items": [
+        {
+          "title": "sandeep-acog/retrosynthesis-tools",
+          "url": "https://github.com/sandeep-acog/retrosynthesis-tools",
+          "date": "2026-12-09T05:43:12Z"
+        },
         {
           "title": "NVIDIA-BioNeMo/SynClaw",
           "url": "https://github.com/NVIDIA-BioNeMo/SynClaw",
@@ -411,7 +430,7 @@
     "github/coupling": {
       "query": "\"cross-coupling\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22cross-coupling%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:27.320955Z",
+      "last_success": "2026-12-09T13:58:44.938046Z",
       "items": [
         {
           "title": "chem-data-extraction/Suzuki-Miyaura",
@@ -428,8 +447,13 @@
     "github/materials": {
       "query": "\"materials property\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22materials+property%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:29.195085Z",
+      "last_success": "2026-12-09T13:58:46.732672Z",
       "items": [
+        {
+          "title": "chengtianwanduzi-code/materials-icl-benchmark",
+          "url": "https://github.com/chengtianwanduzi-code/materials-icl-benchmark",
+          "date": "2026-12-09T08:33:15Z"
+        },
         {
           "title": "Erenaz/Quantum_Material",
           "url": "https://github.com/Erenaz/Quantum_Material",
@@ -455,7 +479,7 @@
     "github/yield": {
       "query": "\"reaction yield\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22reaction+yield%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:31.116461Z",
+      "last_success": "2026-12-09T13:58:48.868125Z",
       "items": [
         {
           "title": "MujeebOnawole/ReactionTrustGNN",
@@ -487,13 +511,13 @@
     "github/free-energy": {
       "query": "\"free energy\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22free+energy%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:32.886497Z",
+      "last_success": "2026-12-09T13:58:50.498820Z",
       "items": []
     },
     "github/selectivity": {
       "query": "\"enantioselectivity\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22enantioselectivity%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:34.180741Z",
+      "last_success": "2026-12-09T13:58:52.374052Z",
       "items": [
         {
           "title": "CesiumAuride526/cmrt-enantioselectivity-reappraisal",
@@ -525,7 +549,7 @@
     "github/penicillin": {
       "query": "\"penicillin fermentation\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22penicillin+fermentation%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:35.289466Z",
+      "last_success": "2026-12-09T13:58:53.531655Z",
       "items": [
         {
           "title": "aabhijnan/penicillin-fault_detection-nn",
@@ -557,45 +581,45 @@
     "github/erythromycin": {
       "query": "\"erythromycin fermentation\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22erythromycin+fermentation%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:35.830711Z",
+      "last_success": "2026-12-09T13:58:53.978766Z",
       "items": []
     },
     "github/bioactivity": {
       "query": "\"bioactivity\" in:name,description fork:false",
       "query_url": "https://api.github.com/search/repositories?q=%22bioactivity%22+in%3Aname%2Cdescription+fork%3Afalse&sort=updated&order=desc&per_page=30",
-      "last_success": "2026-12-08T12:38:37.727086Z",
+      "last_success": "2026-12-09T13:58:55.758016Z",
       "items": [
-        {
-          "title": "SatoryKono/BioactivityDataAcquisition",
-          "url": "https://github.com/SatoryKono/BioactivityDataAcquisition",
-          "date": "2026-12-08T12:35:43Z"
-        },
         {
           "title": "studentiz/MolActAgent",
           "url": "https://github.com/studentiz/MolActAgent",
-          "date": "2026-12-08T09:12:50Z"
+          "date": "2026-12-09T13:57:41Z"
         },
         {
-          "title": "ersilia-os/chembl-antimicrobial-models",
-          "url": "https://github.com/ersilia-os/chembl-antimicrobial-models",
-          "date": "2026-12-07T09:21:52Z"
+          "title": "cyanheads/pubchem-mcp-server",
+          "url": "https://github.com/cyanheads/pubchem-mcp-server",
+          "date": "2026-12-09T13:24:54Z"
         },
         {
-          "title": "royallight1999-jpg/leishbench",
-          "url": "https://github.com/royallight1999-jpg/leishbench",
-          "date": "2026-12-06T10:07:05Z"
+          "title": "SatoryKono/BioactivityDataAcquisition",
+          "url": "https://github.com/SatoryKono/BioactivityDataAcquisition",
+          "date": "2026-12-09T13:57:15Z"
         },
         {
-          "title": "luisina14BIO/molecular-bioactivity-pipeline",
-          "url": "https://github.com/luisina14BIO/molecular-bioactivity-pipeline",
-          "date": "2026-12-05T13:36:00Z"
+          "title": "sbnb-irb/reaxys_integration_in_cc",
+          "url": "https://github.com/sbnb-irb/reaxys_integration_in_cc",
+          "date": "2026-12-09T11:32:00Z"
+        },
+        {
+          "title": "imranasalisu1/AI_And_Drug_Discovery_Course_2026",
+          "url": "https://github.com/imranasalisu1/AI_And_Drug_Discovery_Course_2026",
+          "date": "2026-12-09T10:00:22Z"
         }
       ]
     },
     "huggingface/chemistry-ai": {
       "query": "chemistry",
       "query_url": "https://huggingface.co/api/datasets?search=chemistry&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.194000Z",
+      "last_success": "2026-12-09T13:58:39.305960Z",
       "items": [
         {
           "title": "bangla-edu-ai/chemistry",
@@ -627,7 +651,7 @@
     "huggingface/retrosynthesis": {
       "query": "retrosynthesis",
       "query_url": "https://huggingface.co/api/datasets?search=retrosynthesis&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.271090Z",
+      "last_success": "2026-12-09T13:58:39.381715Z",
       "items": [
         {
           "title": "OsBaran/Retrosynthesis_Dataset",
@@ -644,45 +668,45 @@
     "huggingface/coupling": {
       "query": "cross-coupling",
       "query_url": "https://huggingface.co/api/datasets?search=cross-coupling&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.363032Z",
+      "last_success": "2026-12-09T13:58:39.464977Z",
       "items": []
     },
     "huggingface/materials": {
       "query": "materials",
       "query_url": "https://huggingface.co/api/datasets?search=materials&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.449910Z",
+      "last_success": "2026-12-09T13:58:39.554327Z",
       "items": [
         {
-          "title": "materials-toolkits/lematerial",
-          "url": "https://huggingface.co/datasets/materials-toolkits/lematerial",
-          "date": "2026-12-08T11:37:05.000Z"
+          "title": "materials-toolkits/perov-5",
+          "url": "https://huggingface.co/datasets/materials-toolkits/perov-5",
+          "date": "2026-12-09T10:02:46.000Z"
         },
         {
           "title": "materials-toolkits/oqmd",
           "url": "https://huggingface.co/datasets/materials-toolkits/oqmd",
-          "date": "2026-12-08T11:37:04.000Z"
-        },
-        {
-          "title": "materials-toolkits/alex-mp-20",
-          "url": "https://huggingface.co/datasets/materials-toolkits/alex-mp-20",
-          "date": "2026-12-08T11:36:33.000Z"
+          "date": "2026-12-09T10:02:45.000Z"
         },
         {
           "title": "materials-toolkits/mpts-52",
           "url": "https://huggingface.co/datasets/materials-toolkits/mpts-52",
-          "date": "2026-12-08T11:36:32.000Z"
+          "date": "2026-12-09T10:02:13.000Z"
         },
         {
           "title": "materials-toolkits/mp-20",
           "url": "https://huggingface.co/datasets/materials-toolkits/mp-20",
-          "date": "2026-12-08T11:36:31.000Z"
+          "date": "2026-12-09T10:01:42.000Z"
+        },
+        {
+          "title": "materials-toolkits/lematerial",
+          "url": "https://huggingface.co/datasets/materials-toolkits/lematerial",
+          "date": "2026-12-09T10:01:11.000Z"
         }
       ]
     },
     "huggingface/yield": {
       "query": "reaction-yield",
       "query_url": "https://huggingface.co/api/datasets?search=reaction-yield&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.527503Z",
+      "last_success": "2026-12-09T13:58:39.634660Z",
       "items": [
         {
           "title": "Amvnd1ne/chem-reaction-yield-prediction",
@@ -694,31 +718,31 @@
     "huggingface/free-energy": {
       "query": "free-energy",
       "query_url": "https://huggingface.co/api/datasets?search=free-energy&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.620076Z",
+      "last_success": "2026-12-09T13:58:39.725296Z",
       "items": []
     },
     "huggingface/selectivity": {
       "query": "enantioselectivity",
       "query_url": "https://huggingface.co/api/datasets?search=enantioselectivity&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.696741Z",
+      "last_success": "2026-12-09T13:58:39.815620Z",
       "items": []
     },
     "huggingface/penicillin": {
       "query": "penicillin",
       "query_url": "https://huggingface.co/api/datasets?search=penicillin&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.779073Z",
+      "last_success": "2026-12-09T13:58:39.907473Z",
       "items": []
     },
     "huggingface/erythromycin": {
       "query": "erythromycin",
       "query_url": "https://huggingface.co/api/datasets?search=erythromycin&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.859669Z",
+      "last_success": "2026-12-09T13:58:39.983833Z",
       "items": []
     },
     "huggingface/bioactivity": {
       "query": "bioactivity",
       "query_url": "https://huggingface.co/api/datasets?search=bioactivity&sort=lastModified&direction=-1&limit=30&full=true",
-      "last_success": "2026-12-08T12:38:22.951335Z",
+      "last_success": "2026-12-09T13:58:40.071438Z",
       "items": [
         {
           "title": "Sepideh2027/Bioactivity-Bench",
@@ -748,7 +772,7 @@
       ]
     },
     "openreview/chemistry-ai": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -815,7 +839,7 @@
       ]
     },
     "openreview/retrosynthesis": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -882,7 +906,7 @@
       ]
     },
     "openreview/coupling": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -901,7 +925,7 @@
       ]
     },
     "openreview/materials": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -968,7 +992,7 @@
       ]
     },
     "openreview/yield": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -999,7 +1023,7 @@
       ]
     },
     "openreview/free-energy": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -1066,13 +1090,13 @@
       ]
     },
     "openreview/selectivity": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": []
     },
     "openreview/bioactivity": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -1139,7 +1163,7 @@
       ]
     },
     "openreview/penicillin": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": [
@@ -1158,11 +1182,20 @@
       ]
     },
     "openreview/erythromycin": {
-      "last_success": "2026-12-08T12:39:31.972071Z",
+      "last_success": "2026-12-09T14:01:34.532789Z",
       "error": null,
       "query_url": "data/openreview.json",
       "items": []
     }
   },
-  "errors": []
+  "errors": [
+    "papers/chemistry-ai The read operation timed out",
+    "papers/coupling The read operation timed out",
+    "papers/yield The read operation timed out",
+    "papers/free-energy The read operation timed out",
+    "papers/selectivity The read operation timed out",
+    "papers/penicillin The read operation timed out",
+    "papers/erythromycin HTTP Error 503: Service Temporarily Unavailable",
+    "papers/bioactivity HTTP Error 503: Service Temporarily Unavailable"
+  ]
 }

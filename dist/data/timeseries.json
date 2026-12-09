@@ -1,6 +1,8 @@
 {
-  "checked_at": "2026-12-08T12:38:14.765569Z",
-  "errors": [],
+  "checked_at": "2026-12-09T13:58:31.536878Z",
+  "errors": [
+    "ChEMBL: <urlopen error [Errno 111] Connection refused>"
+  ],
   "publications": {
     "dataset": {
       "": [
@@ -3104,6 +3106,6 @@
         "total": 2827
       }
     ],
-    "as_of": "2026-12-08T12:38:22.091703Z"
+    "as_of": "2026-12-09T13:58:39.214745Z"
   }
 }
