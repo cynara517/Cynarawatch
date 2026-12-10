@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-09T14:01:34.532789Z",
-  "last_success": "2026-12-09T14:01:34.532789Z",
+  "checked_at": "2026-12-10T16:16:09.601334Z",
+  "last_success": "2026-12-10T16:16:09.601334Z",
   "error": null,
   "terms": {
     "chemistry-ai": [
@@ -525,6 +525,30 @@
       ]
     },
     {
+      "forum": "Af2FYpRoqs",
+      "title": "taqo: free-energy perturbation quality congeneric ranking from a single interaction energy",
+      "url": "https://openreview.net/forum?id=Af2FYpRoqs",
+      "date": "2026-09-06",
+      "public_date": "2026-12-09",
+      "venue": "NeurIPS 2026 Workshop GEM Bio Poster",
+      "venue_id": "NeurIPS.cc/2026/Workshop/GEM_Bio",
+      "topics": [
+        "free-energy"
+      ]
+    },
+    {
+      "forum": "U8NElRSXpl",
+      "title": "RetroVirtSyn: Adaptive Multi‑Center Virtual Synthons for Single‑Step Retrosynthesis",
+      "url": "https://openreview.net/forum?id=U8NElRSXpl",
+      "date": "2026-09-05",
+      "public_date": "2026-10-02",
+      "venue": "NeurIPS2026-AI4DD",
+      "venue_id": "NeurIPS.cc/2026/Workshop/AI4DD",
+      "topics": [
+        "retrosynthesis"
+      ]
+    },
+    {
       "forum": "VGzQWmL9Pb",
       "title": "ChemOPD: Multi-Teacher On-Policy Distillation for Multi-Task Chemical Reasoning",
       "url": "https://openreview.net/forum?id=VGzQWmL9Pb",
@@ -669,6 +693,18 @@
       ]
     },
     {
+      "forum": "e9PkDoadMy",
+      "title": "Few-Shot Bioactivity Prediction with Meta-Learning under Assay Heterogeneity",
+      "url": "https://openreview.net/forum?id=e9PkDoadMy",
+      "date": "2026-08-29",
+      "public_date": "2026-10-02",
+      "venue": "NeurIPS2026-AI4DD",
+      "venue_id": "NeurIPS.cc/2026/Workshop/AI4DD",
+      "topics": [
+        "bioactivity"
+      ]
+    },
+    {
       "forum": "50Etw0SEKD",
       "title": "Bridging First-Principles Material Property Predictions and Experimental Solar Cell Performance using a Multiscale Bayesian Optimization Framework",
       "url": "https://openreview.net/forum?id=50Etw0SEKD",
@@ -678,6 +714,18 @@
       "venue_id": "NeurIPS.cc/2026/Workshop/AI4Mat",
       "topics": [
         "materials"
+      ]
+    },
+    {
+      "forum": "MnrTLKW3EK",
+      "title": "HARVEST: Opening Up the Dark Bioactivity Data of Pharmaceutical Patents with AI Agents",
+      "url": "https://openreview.net/forum?id=MnrTLKW3EK",
+      "date": "2026-08-28",
+      "public_date": "2026-10-02",
+      "venue": "NeurIPS2026-AI4DD",
+      "venue_id": "NeurIPS.cc/2026/Workshop/AI4DD",
+      "topics": [
+        "bioactivity"
       ]
     },
     {
@@ -762,6 +810,18 @@
       "venue_id": "NeurIPS.cc/2026/Workshop/AI4Mat",
       "topics": [
         "materials"
+      ]
+    },
+    {
+      "forum": "1YZF9y49tF",
+      "title": "Uncertainty Quantification and Calibration in Template-Based Retrosynthesis Models: A Cross-Architecture Study of LocalRetro and MHNreact",
+      "url": "https://openreview.net/forum?id=1YZF9y49tF",
+      "date": "2026-08-18",
+      "public_date": "2026-10-02",
+      "venue": "NeurIPS2026-AI4DD",
+      "venue_id": "NeurIPS.cc/2026/Workshop/AI4DD",
+      "topics": [
+        "retrosynthesis"
       ]
     },
     {

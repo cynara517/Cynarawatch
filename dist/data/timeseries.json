@@ -1,7 +1,8 @@
 {
-  "checked_at": "2026-12-09T13:58:31.536878Z",
+  "checked_at": "2026-12-10T16:11:33.961644Z",
   "errors": [
-    "ChEMBL: <urlopen error [Errno 111] Connection refused>"
+    "ChEMBL: <urlopen error [Errno 111] Connection refused>",
+    "DataCite: The read operation timed out"
   ],
   "publications": {
     "dataset": {
