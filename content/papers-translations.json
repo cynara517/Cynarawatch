@@ -343,5 +343,20 @@
   "谷歌学术": "Google Scholar",
   "陈诗凡": "Shifan Chen",
   "化学观测站": "ChemWatch",
-  "大胡蜂轨迹跟踪 · 人脸识别": "Asian giant hornet trajectory tracking · Face recognition"
+  "大胡蜂轨迹跟踪 · 人脸识别": "Asian giant hornet trajectory tracking · Face recognition",
+  "PALM：发酵早期的读数，能告诉我们什么？": "PALM: What can early fermentation measurements tell us?",
+  "发酵过程的阶段感知建模": "Phase-aware modeling of fermentation",
+  "已录用，等待 DOI": "Accepted for publication, DOI pending",
+  "延续 Bio-Process Safeguard（ICPADS 2026）": "Continuing Bio-Process Safeguard (ICPADS 2026)",
+  "延续 Bio-Process Safeguard（ICPADS 2026） · 第一作者": "Continuing Bio-Process Safeguard (ICPADS 2026) · First author",
+  "期刊论文": "Journal article",
+  "发酵早期的读数变化缓慢，也容易缺失。PALM 用同一批次的早期观测补全缺测值，再结合后期过程变量估计质量、预测未来轨迹。": "Early fermentation readings change slowly and may be missing. PALM uses observations from the same batch to fill the gaps, then combines the early state with later measurements to estimate quality and forecast future trajectories.",
+  "PALM 框架图。早期测量经正交投影与缺失值校正后，为后期的软测量和预测提供批次信息。": "PALM framework. Orthogonal projection and correction of missing early measurements provide batch context for later soft sensing and forecasting.",
+  "从异常监测到质量预测": "From anomaly monitoring to quality prediction",
+  "在 Bio-Process Safeguard 中，我关心的是：眼前这段传感器曲线，放在当前发酵阶段里是否合理？做 PALM 时，我把这个问题向前推了一步：如果一个批次早期的读数变化很小，还缺了几次测量，它们能告诉我们多少关于后期产品质量的信息？两项工作的联系，在于都要结合发酵所处的阶段来解释一条读数。": "In Bio-Process Safeguard, I asked whether a sensor trace made sense for the current stage of fermentation. PALM grew out of a further question. If the early readings in a batch barely move and a few measurements are missing, what can they still tell us about product quality later on? Both projects interpret a reading in light of the stage at which it was taken.",
+  "如何用好早期测量": "How PALM uses early measurements",
+  "PALM 分别用训练批次学习早期和后期的时间基底。对新批次，模型先用已有的早期读数校正缺失值，再把补全后的早期状态交给机理图网络。软测量利用同一阶段的其他变量估计质量轨迹；预测则只看历史窗口，估计未来的质量或全部变量。三个下游任务分别训练。": "PALM learns separate temporal bases for the early and later stages from training batches. For a new batch, it uses the available early readings to correct the missing entries, then passes the completed state to a mechanism-guided graph network. Soft sensing estimates quality using other variables from the same stage. Forecasting uses a historical window to predict future quality or all variables. Each downstream task is trained separately.",
+  "两项实验结果": "Two results from the paper",
+  "在 PPAPC 上，软测量模型估计动态阶段产品质量的 RMSE 为 0.7657。在 EP 上，提前三个采样步预测质量的 RMSE 为 0.0095。前者衡量同一阶段的质量估计，后者衡量对未来轨迹的预测。": "On PPAPC, the soft sensor estimated dynamic-stage product quality with an RMSE of 0.7657. On EP, the three-step-ahead target forecast had an RMSE of 0.0095. The first measures quality estimation over the observed stage. The second measures prediction of a future trajectory.",
+  "12 项论文与会议成果，记录研究问题、方法与背后的经历。本科阶段的五项工作按主题合并展示。": "12 journal and conference papers, with their questions, methods and stories. Five undergraduate studies are grouped by theme."
 }
