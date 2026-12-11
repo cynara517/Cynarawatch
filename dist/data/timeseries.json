@@ -1,9 +1,6 @@
 {
-  "checked_at": "2026-12-10T16:11:33.961644Z",
-  "errors": [
-    "ChEMBL: <urlopen error [Errno 111] Connection refused>",
-    "DataCite: The read operation timed out"
-  ],
+  "checked_at": "2026-12-11T06:05:07.740193Z",
+  "errors": [],
   "publications": {
     "dataset": {
       "": [
@@ -3096,7 +3093,7 @@
       },
       {
         "year": 2026,
-        "annual": 388,
+        "annual": 390,
         "partial": true,
         "sources": [
           {
@@ -3104,9 +3101,9 @@
             "url": "https://api.datacite.org/dois?client-id=ethz.marvel&resource-type-id=dataset&page%5Bsize%5D=25&query=publicationYear%3A2026"
           }
         ],
-        "total": 2827
+        "total": 2829
       }
     ],
-    "as_of": "2026-12-09T13:58:39.214745Z"
+    "as_of": "2026-12-11T06:05:12.430737Z"
   }
 }
