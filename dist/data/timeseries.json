@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T06:05:07.740193Z",
+  "checked_at": "2026-12-11T17:24:35.919170Z",
   "errors": [],
   "publications": {
     "dataset": {
@@ -3093,7 +3093,7 @@
       },
       {
         "year": 2026,
-        "annual": 390,
+        "annual": 398,
         "partial": true,
         "sources": [
           {
@@ -3101,9 +3101,9 @@
             "url": "https://api.datacite.org/dois?client-id=ethz.marvel&resource-type-id=dataset&page%5Bsize%5D=25&query=publicationYear%3A2026"
           }
         ],
-        "total": 2829
+        "total": 2837
       }
     ],
-    "as_of": "2026-12-11T06:05:12.430737Z"
+    "as_of": "2026-12-11T17:24:47.114573Z"
   }
 }
