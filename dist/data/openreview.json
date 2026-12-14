@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-13T15:20:23.584809Z",
-  "last_success": "2026-12-13T15:20:23.584809Z",
+  "checked_at": "2026-12-14T16:40:45.208310Z",
+  "last_success": "2026-12-14T16:40:45.208310Z",
   "error": null,
   "terms": {
     "chemistry-ai": [
@@ -470,8 +470,8 @@
       "url": "https://openreview.net/forum?id=CoYozRrd7p",
       "date": "2026-09-12",
       "public_date": "2026-10-03",
-      "venue": "ICLR 2027 Conference Submission",
-      "venue_id": "ICLR.cc/2027/Conference/Submission",
+      "venue": "ICLR 2027 Conference Withdrawn Submission",
+      "venue_id": "ICLR.cc/2027/Conference/Withdrawn_Submission",
       "topics": [
         "chemistry-ai"
       ]
