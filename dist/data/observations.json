@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-14T16:38:30.145403Z",
+  "checked_at": "2026-12-15T21:00:30.618632Z",
   "items": [
     {
       "id": "uspto-full",
@@ -84,9 +84,9 @@
     },
     {
       "id": "matbench",
-      "revision": "62f946f89d6ea6a43e827f1303a73718c0233dd0",
-      "url": "https://github.com/materialsproject/matbench/commit/62f946f89d6ea6a43e827f1303a73718c0233dd0",
-      "upstream_date": "2026-12-11T00:10:01Z",
+      "revision": "8f07d6651012b31b4ca43c61812fab5e5c2c6247",
+      "url": "https://github.com/materialsproject/matbench/commit/8f07d6651012b31b4ca43c61812fab5e5c2c6247",
+      "upstream_date": "2026-12-15T05:48:10Z",
       "signal": "repository_change",
       "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
     },
@@ -384,6 +384,18 @@
     }
   ],
   "events": [
+    {
+      "id": "matbench",
+      "name": "Matbench",
+      "observation": {
+        "revision": "8f07d6651012b31b4ca43c61812fab5e5c2c6247",
+        "url": "https://github.com/materialsproject/matbench/commit/8f07d6651012b31b4ca43c61812fab5e5c2c6247",
+        "upstream_date": "2026-12-15T05:48:10Z",
+        "signal": "repository_change",
+        "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
+      },
+      "observed_at": "2026-12-15T21:00:30.618632Z"
+    },
     {
       "id": "matbench",
       "name": "Matbench",
