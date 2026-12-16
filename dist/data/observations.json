@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-15T21:00:30.618632Z",
+  "checked_at": "2026-12-16T03:56:51.935914Z",
   "items": [
     {
       "id": "uspto-full",
@@ -378,6 +378,10 @@
     }
   ],
   "errors": [
+    {
+      "id": "erythromycin-efp",
+      "error": "The read operation timed out"
+    },
     {
       "id": "deltascience",
       "error": "DeltaScience task schema changed; refusing partial snapshot"
