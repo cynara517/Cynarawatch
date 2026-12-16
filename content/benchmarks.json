@@ -1,6 +1,52 @@
 {
   "author": "Shifan Chen",
   "version": "v1.0",
+  "collaborations": [
+    {
+      "id": "B01",
+      "title": {
+        "zh": "固定磁面的五线圈 Fourier 优化",
+        "en": "Fourier optimization of five coils for a fixed magnetic surface"
+      },
+      "question": {
+        "zh": "怎样调整五个线圈的形状，让它们产生的磁场尽可能贴合给定磁面？",
+        "en": "How can five coils be shaped so their magnetic field follows a prescribed surface as closely as possible?"
+      }
+    },
+    {
+      "id": "LH-1",
+      "title": {
+        "zh": "仿星器准轴对称边界优化",
+        "en": "Stellarator boundary optimization for quasi-axisymmetry"
+      },
+      "question": {
+        "zh": "怎样调整仿星器的等离子体边界，让磁场保持准轴对称？",
+        "en": "How can the plasma boundary of a stellarator be shaped to preserve quasi-axisymmetry?"
+      }
+    },
+    {
+      "id": "LH-2",
+      "title": {
+        "zh": "仿星器快离子约束优化",
+        "en": "Optimizing fast-ion confinement in a stellarator"
+      },
+      "question": {
+        "zh": "怎样改变仿星器的构型，让更多快离子留在等离子体中？",
+        "en": "Which changes to a stellarator configuration help retain more fast ions in the plasma?"
+      }
+    },
+    {
+      "id": "LH-3",
+      "title": {
+        "zh": "仿星器准螺旋对称边界优化",
+        "en": "Stellarator boundary optimization for quasi-helical symmetry"
+      },
+      "question": {
+        "zh": "怎样优化仿星器的边界形状，让磁场更接近准螺旋对称？",
+        "en": "How can the stellarator boundary be shaped to bring the magnetic field closer to quasi-helical symmetry?"
+      }
+    }
+  ],
   "tasks": [
     {
       "id": "C-01",

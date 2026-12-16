@@ -175,8 +175,8 @@ Code is MIT-licensed. Design inspired by [Scaling Biology](https://wconnell.gith
 
 ## My benchmark design notes
 
-[Explore the bilingual portfolio](https://cynara517.github.io/Cynarawatch/benchmarks/) by **Shifan Chen**, presenting four chemistry tasks contributed to DeltaScience: C-01, CSF-1, CSF-2 and CSF-3. Each v1.0 note covers research inspiration, scientific motivation, tools, verification criteria and reflections on model performance.
+[My benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) includes four chemistry design notes (C-01, CSF-1, CSF-2 and CSF-3) covering research inspiration, tools, verification and model performance. I also contributed to [four fusion physics tasks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en#collaborations) (B01, LH-1, LH-2 and LH-3). I adapted them to Harbor, refined the verifiers, checked the ground truth and full-reward reference solutions, and designed anti-cheating checks using the Terminal-Bench-Science rubric.
 
 The preserved public score snapshot is dated November 25, 2026 and was saved on November 27. Tables list the model, harness and score out of 100, identifying incomplete sets of scored rounds. Pending rounds are excluded from the mean.
 
-Edit `content/benchmarks.json` and run `python3 scripts/build_benchmarks.py` to regenerate the static pages. The portfolio shares the main site's language preference and can be read offline; external papers still require an internet connection. Only curated design notes and public metadata are included.
+Edit `content/benchmarks.json` and run `python3 scripts/build_site.py` to regenerate the static pages. The portfolio shares the main site's language preference and can be read offline; external papers still require an internet connection. Only curated design notes and public metadata are included.

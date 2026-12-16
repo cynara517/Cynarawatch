@@ -171,8 +171,8 @@ python3 -m http.server 8888 --directory dist
 
 ## 我的 Benchmark 设计笔记
 
-`dist/benchmarks/index.html` 展示 Shifan Chen 为 DeltaScience 贡献的四道化学题。专题与主站共享中英文语言偏好，涵盖论文与 Hyra 灵感、科研意义、工具、验收维度和设计反思。四题页面版本均为 v1.0。
+[我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) 保留了 C-01、CSF-1、CSF-2、CSF-3 四篇化学题设计笔记，记录科研灵感、工具、验收标准和模型表现。[我参与的四道聚变物理题](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh#collaborations) 为 B01、LH-1、LH-2、LH-3。我的工作包括适配 Harbor 任务结构、完善评分器、核验真值与满分参考解，以及参照 Terminal-Bench-Science 设计防作弊检查。
 
 原站成绩以 2026-11-25 的公开快照为准，包含模型、Harness、0–100 分与已出分轮次数；2026-11-27 保存至 `dist/benchmarks/archive/2026-11-27-model-scores.json`。未出分轮次不计入均分。
 
-编辑 `content/benchmarks.json` 后运行 `python3 scripts/build_benchmarks.py` 生成静态页面。页面引用本地 `dist/i18n.js`，支持离线浏览；论文外链需要联网。对 TBS 的描述是方法和标准上的参照，不代表官方收录或认证。不会分发题包、隐藏答案、原始轨迹或内部审查材料。
+编辑 `content/benchmarks.json` 后运行 `python3 scripts/build_site.py` 生成静态页面。页面引用本地 `dist/i18n.js`，支持离线浏览；论文外链需要联网。对 TBS 的描述是方法和标准上的参照，不代表官方收录或认证。不会分发题包、隐藏答案、原始轨迹或内部审查材料。

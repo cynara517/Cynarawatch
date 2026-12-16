@@ -40,11 +40,36 @@ def scoretable(task):
 cards=''
 for t in TASKS:
  cards+=f'<a class="task-card" href="{t["id"].lower()}.html"><div class="task-top"><span class="code">{t["id"]}</span>'+bi('span',t['field'])+'</div>'+bi('h3',t['title'])+p(t['question'])+bi('span','阅读设计笔记','Read the design notes',attrs='class="read"')+'</a>'
-body='<section class="hero">'+bi('p','研究笔记 / 评测设计','Research Notes / Benchmark Design',attrs='class="eyebrow"')+bi('h1','从科研灵感，到可验收的智能体任务。','From scientific inspiration to verifiable agent tasks.')+p('我为 DeltaScience 贡献了 C-01、CSF-1、CSF-2、CSF-3 四道化学题。这里记录它们从研究阅读到任务设计的过程，以及我从模型运行与验收记录中得到的反思。','I contributed four chemistry tasks to DeltaScience: C-01, CSF-1, CSF-2 and CSF-3. These notes trace their development from research reading to task design, alongside reflections on model execution and verification.',attrs='class="lead"')+'<div class="hero-links">'+a('#tasks','探索四道题','Explore the four tasks','class="button"')+a('#standards','与 Terminal-Bench-Science 的联系','Connection to Terminal-Bench-Science','class="text-link"')+'</div><div class="byline">'+bi('span','作者：陈诗凡','By Shifan Chen')+a('https://deltascience.bohrium.com/','摘录自原网站 DeltaScience','Excerpted from the original DeltaScience website')+'</div></section>'
+body='<section class="hero">'+bi('p','研究笔记 / 评测设计','Research Notes / Benchmark Design',attrs='class="eyebrow"')+bi('h1','从科研灵感，到可验收的智能体任务。','From scientific inspiration to verifiable agent tasks.')+p('在 DeltaScience，我把阅读文献时的思考写进了四道化学题，也参与了四道聚变物理题的实现与验证。','These notes trace four DeltaScience chemistry tasks from the literature to task design. I also describe how I helped implement and verify four fusion physics tasks.',attrs='class="lead"')+'<div class="hero-links">'+a('#tasks','化学题设计笔记','Chemistry design notes','class="button"')+a('#collaborations','我参与的题目','Tasks I contributed to','class="text-link"')+a('#standards','与 Terminal-Bench-Science 的联系','Connection to Terminal-Bench-Science','class="text-link"')+'</div><div class="byline">'+bi('span','作者：陈诗凡','By Shifan Chen')+a('https://deltascience.bohrium.com/','摘录自原网站 DeltaScience','Excerpted from the original DeltaScience website')+'</div></section>'
 body+='<section class="design-path" aria-label="设计方法" data-en-aria="Design approach">'
 for z,e,z2,e2 in [('灵感来源','Inspiration','论文与研究展示','Papers and research demonstrations'),('科学问题','Scientific question','明确研究边界','Define the scientific scope'),('任务实现','Implementation','工具与交付物','Tools and deliverables'),('评价与反思','Evaluation and reflection','独立验收证据','Independent verification')]:
  body+='<div>'+bi('span',z,e)+bi('strong',z2,e2)+'</div>'
-body+='</section><section id="tasks"><div class="section-title">'+bi('p','我的出题贡献','My Contributions',attrs='class="eyebrow"')+bi('h2','四道题，四种科学执行能力','Four tasks, four facets of scientific execution')+p('很高兴参与设计，四个题从化学角度出发，我想考察 LLM 在有机合成、计算化学方面的表现。','I am glad to have contributed to the design. These four tasks take a chemistry perspective to examine how LLMs perform in organic synthesis and computational chemistry.')+'</div><div class="task-grid">'+cards+'</div></section>'
+body+='</section><section id="tasks"><div class="section-title">'+bi('p','我的出题贡献','My Contributions',attrs='class="eyebrow"')+bi('h2','四道化学题，四种科学执行能力','Four chemistry tasks, four facets of scientific execution')+p('我想通过这四道题，考察大语言模型在有机合成和计算化学中的表现。','I used these four tasks to explore how language models perform in organic synthesis and computational chemistry.')+'</div><div class="task-grid">'+cards+'</div></section>'
+
+body+=(
+ '<section id="collaborations"><div class="section-title">'
+ +bi('p','物理学 / 聚变与等离子体','Physics / Fusion and plasma physics',attrs='class="eyebrow"')
+ +bi('h2','我参与的四道题','Four tasks I contributed to')
+ +p('这四道题在 DeltaScience 上的署名顺序为林杭、陈诗凡。','DeltaScience lists Hang Lin and Shifan Chen, in that order, for all four tasks.')
+ +'</div><div class="task-grid">'
+)
+for t in DATA['collaborations']:
+ code=t['id']
+ body+=(
+  f'<a class="task-card" href="https://deltascience.bohrium.com/questions/{code}" target="_blank" rel="noopener noreferrer">'
+  f'<div class="task-top"><span class="code">{code}</span>'
+  +bi('span','我参与的','Contributor',attrs='class="role"')+'</div>'
+  +bi('h3',t['title'])+p(t['question'])
+  +bi('span','查看 DeltaScience 原题 ↗','View on DeltaScience ↗',attrs='class="read"')+'</a>'
+ )
+body+=(
+ '</div><div class="contribution">'
+ +bi('h3','我做了什么','My contribution')
+ +p('我把这四道题改成标准的 Harbor 任务，统一整理题面、运行环境、参考解和测试脚本。我完善了评分器，逐题核对评分所依据的真值，并确认每道题都有能获得满分（Reward = 1）的参考解。我还参照 Terminal-Bench-Science 的标准设计了防作弊检查，避免智能体仅凭填入预期数值就能得分。',
+    'I converted all four tasks to the standard Harbor format, organizing the instructions, environment, reference solution and tests. I refined the verifiers, checked the ground truth and confirmed that each task has a reference solution that earns full credit (Reward = 1). Following the Terminal-Bench-Science rubric, I designed checks to prevent agents from earning credit simply by reporting expected values.')
+ +'</div></section>'
+)
+
 body+='<section id="standards" class="standards"><div>'+bi('p','设计方法 / Terminal-Bench-Science','Method / Terminal-Bench-Science',attrs='class="eyebrow"')+bi('h2','以 TBS 的任务标准，审视自己的设计。','Examining my designs through the TBS task standards.')+p('我的题目设计与审查以 Terminal-Bench-Science 的公开标准为参照，关注真实科研工作流、可复现环境、独立验收，以及题面与测试的一致性。','My task design and review take the public Terminal-Bench-Science standards as a reference, focusing on real research workflows, reproducible environments, independent verification and alignment between instructions and tests.')+ext('https://github.com/harbor-framework/terminal-bench-science/blob/f3566474429773b0b22735ff636457f57c7935c9/rubrics/task-implementation.toml','查看所参照版本的官方 rubric','Read the referenced official rubric')+'</div><dl class="principles">'
 for z,e,zd,ed in [('科学问题可执行','Executable scientific questions','把文献问题落实为明确输入、工具、交付物与研究边界。','Translate research questions into explicit inputs, tools, deliverables and scientific boundaries.'),('关键结果可核验','Verifiable results','用独立计算检查科学产物，而非依赖模型的完成声明。','Check scientific outputs with independent computation rather than relying on a model’s completion claim.'),('结果解释有边界','Bounded interpretations','区分科学失败、格式问题、基础设施异常及尚未评分。','Distinguish scientific failure, format errors, infrastructure problems and unscored runs.'),('用轨迹改进任务','Learning from trajectories','发现协议歧义和实现差异时，先检视验收契约，再解释模型表现。','When protocol ambiguity or implementation differences arise, examine the verification contract before interpreting model performance.')]:body+='<div>'+bi('dt',z,e)+bi('dd',zd,ed)+'</div>'
 body+='</dl></section><section class="takeaways">'+bi('p','设计中的收获','What I Learned',attrs='class="eyebrow"')+bi('h2','分数之外，我更关注证据如何形成。','Beyond scores, I care about how evidence is built.')+'<div class="lesson-grid">'
