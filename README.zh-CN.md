@@ -8,13 +8,14 @@
 
 运行 `python3 scripts/build_site.py` 生成共享导航与中英文页面。论文译文位于 `content/papers-translations.json`，中文叙述位于 `dist/papers/app.js`。论文图片保留各自来源许可，见 `dist/papers/assets/ATTRIBUTION.md`。
 
-## [我的论文 · 暑期学习与学术会议](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#experiences)
+## 我的论文
 
-| [慕尼黑大学 MDA 暑校](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | [IEEE BIBM 2025](https://biod.whu.edu.cn/bibm2025/) |
-| --- | --- |
-| [![学生在图书馆里学习](dist/papers/assets/misu-library.jpg)](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | [![武汉 IEEE BIBM 2025 主会场的讲者和听众](dist/papers/assets/bibm-wuhan.jpg)](https://biod.whu.edu.cn/bibm2025/) |
-| **2024 年 8 月 · 德国慕尼黑**<br>我在暑校巩固了机器学习基础，并把所学方法用在几个金融项目中。 | **2025 年 12 月 15–18 日 · 中国武汉**<br>我以听众身份参会，在武汉听了几场生物信息学和生物医学报告。 |
-| [慕尼黑大学暑校官网配图 · © IUCM](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/) | [会场照片 · TL Meeting](http://www.tlmeeting.com/case/18/189.html) |
+[全部论文](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#publications) · [图片来源](dist/papers/assets/ATTRIBUTION.md#summer-school-and-conference-photographs)
+
+| 暑校 / 会议 | 时间与地点 | 我的经历 | 照片 |
+| --- | --- | --- | --- |
+| [慕尼黑大学 MDA 暑校](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | 2024 年 8 月<br>德国慕尼黑 | 我在暑校巩固了机器学习基础，并把所学方法用在几个金融项目中。 | [<img src="dist/papers/assets/misu-library.jpg" width="144" alt="慕尼黑大学暑校官网配图 © IUCM">](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) |
+| [IEEE BIBM 2025](https://biod.whu.edu.cn/bibm2025/) | 2025 年 12 月 15–18 日<br>中国武汉 | 我以听众身份参会，现场听了几场关于生物信息学和生物医学的报告。 | [<img src="dist/papers/assets/bibm-wuhan.jpg" width="144" alt="武汉 IEEE BIBM 2025 会场，TL Meeting">](https://biod.whu.edu.cn/bibm2025/) |
 
 ## 我的比赛
 
