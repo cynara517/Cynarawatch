@@ -8,6 +8,14 @@ A bilingual home for **My Benchmarks**, **My Papers**, **My Competitions** and *
 
 Build the shared navigation and bilingual pages with `python3 scripts/build_site.py`. Paper translations are maintained in `content/papers-translations.json`; Chinese stories live in `dist/papers/app.js`. Third-party paper figures retain their source licenses; see `dist/papers/assets/ATTRIBUTION.md`.
 
+## [My Papers · Summer school & conferences](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#experiences)
+
+| [LMU Munich · MDA Summer School](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | [IEEE BIBM 2025](https://biod.whu.edu.cn/bibm2025/) |
+| --- | --- |
+| [![Students studying in a library](dist/papers/assets/misu-library.jpg)](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | [![Speaker and audience at IEEE BIBM 2025 in Wuhan](dist/papers/assets/bibm-wuhan.jpg)](https://biod.whu.edu.cn/bibm2025/) |
+| **August 2024 · Munich, Germany**<br>At LMU Munich, I revisited the fundamentals of machine learning and applied them to several finance projects. | **15–18 December 2025 · Wuhan, China**<br>I attended several talks on bioinformatics and biomedicine at the conference in Wuhan. |
+| [MISU website photo · © IUCM](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/) | [Conference photo · TL Meeting](http://www.tlmeeting.com/case/18/189.html) |
+
 ## My Competitions
 
 The three Bohrium leaderboards were captured on 4 December 2026. Each competition entry links to its design and original screenshots.

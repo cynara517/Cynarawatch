@@ -358,5 +358,20 @@ window.paperEnglish = {
   "PALM 分别用训练批次学习早期和后期的时间基底。对新批次，模型先用已有的早期读数校正缺失值，再把补全后的早期状态交给机理图网络。软测量利用同一阶段的其他变量估计质量轨迹；预测则只看历史窗口，估计未来的质量或全部变量。三个下游任务分别训练。": "PALM learns separate temporal bases for the early and later stages from training batches. For a new batch, it uses the available early readings to correct the missing entries, then passes the completed state to a mechanism-guided graph network. Soft sensing estimates quality using other variables from the same stage. Forecasting uses a historical window to predict future quality or all variables. Each downstream task is trained separately.",
   "两项实验结果": "Two results from the paper",
   "在 PPAPC 上，软测量模型估计动态阶段产品质量的 RMSE 为 0.7657。在 EP 上，提前三个采样步预测质量的 RMSE 为 0.0095。前者衡量同一阶段的质量估计，后者衡量对未来轨迹的预测。": "On PPAPC, the soft sensor estimated dynamic-stage product quality with an RMSE of 0.7657. On EP, the three-step-ahead target forecast had an RMSE of 0.0095. The first measures quality estimation over the observed stage. The second measures prediction of a future trajectory.",
-  "12 项论文与会议成果，记录研究问题、方法与背后的经历。本科阶段的五项工作按主题合并展示。": "12 journal and conference papers, with their questions, methods and stories. Five undergraduate studies are grouped by theme."
+  "12 项论文与会议成果，记录研究问题、方法与背后的经历。本科阶段的五项工作按主题合并展示。": "12 journal and conference papers, with their questions, methods and stories. Five undergraduate studies are grouped by theme.",
+  "暑期学习与学术会议": "Summer school & conferences",
+  "2024 年 8 月 · 德国慕尼黑": "August 2024 · Munich, Germany",
+  "2025 年 12 月 15–18 日 · 中国武汉": "15–18 December 2025 · Wuhan, China",
+  "慕尼黑大学 MDA 暑校": "LMU Munich · MDA Summer School",
+  "金融与会计中的机器学习与数据分析": "Machine Learning and Data Analytics in Finance and Accounting",
+  "IEEE 生物信息学与生物医学国际会议": "IEEE International Conference on Bioinformatics and Biomedicine",
+  "我在暑校巩固了机器学习基础，并把所学方法用在几个金融项目中。": "At LMU Munich, I revisited the fundamentals of machine learning and applied them to several finance projects.",
+  "我以听众身份参会，在武汉听了几场生物信息学和生物医学报告。": "I attended several talks on bioinformatics and biomedicine at the conference in Wuhan.",
+  "慕尼黑大学暑校官网配图 · © IUCM": "MISU website photo · © IUCM",
+  "会场照片 · TL Meeting": "Conference photo · TL Meeting",
+  "学生在图书馆里学习": "Students studying in a library",
+  "武汉 IEEE BIBM 2025 主会场的讲者和听众": "Speaker and audience at IEEE BIBM 2025 in Wuhan",
+  "会议日程": "Conference program",
+  "课程官网": "Course website",
+  "会议官网": "Conference website"
 };

@@ -31,7 +31,7 @@ for path in (DIST/'benchmarks').glob('*.html'):
  path.write_text(s);chrome(path,'benchmarks','../')
 chemnav='<nav class="section-nav" aria-label="化学观测站" data-en-aria="ChemWatch"><a href="#overview" data-nav="overview" data-en="Overview">概览</a><a href="#catalog" data-nav="catalog" data-en="Catalog">数据目录</a><a href="#connect" data-nav="connect" data-en="Connect an agent">连接智能体</a><a href="#method" data-nav="method" data-en="Methods">统计方法</a></nav>'
 chrome(DIST/'chemwatch.html','chemwatch',subnav=chemnav)
-papernav='<nav class="section-nav" aria-label="论文导航" data-en-aria="Paper navigation"><a href="#overview" data-en="Research overview">研究概览</a><a href="#publications" data-en="All publications">全部成果</a><a href="#undergraduate" data-en="Undergraduate explorations">本科探索</a><a href="#about" data-en="About & collaboration">关于与合作</a></nav>'
+papernav='<nav class="section-nav" aria-label="论文导航" data-en-aria="Paper navigation"><a href="#overview" data-en="Research overview">研究概览</a><a href="#publications" data-en="All publications">全部成果</a><a href="#undergraduate" data-en="Undergraduate explorations">本科探索</a><a href="#experiences" data-en="Summer school &amp; conferences">暑校与参会</a><a href="#about" data-en="About & collaboration">关于与合作</a></nav>'
 chrome(DIST/'papers/index.html','papers','../',papernav)
 (DIST/'index.html').write_text((ROOT/'content/home.html').read_text().replace('<!-- SITE_HEADER -->',header('home')))
 competitions = (ROOT / 'content/competitions.html').read_text()

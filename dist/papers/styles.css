@@ -14,3 +14,13 @@
 .cover-hint{position:absolute;right:14px;bottom:9px;color:#41566f;font-size:13px;line-height:1.4}
 .paper-cover:hover .cover-hint,.paper-cover:focus-visible .cover-hint{text-decoration:underline;color:#173f74}
 @media(max-width:560px){.paper-cover{padding:12px 12px 34px;max-height:none}}
+
+#experiences {margin:0 0 44px;scroll-margin-top:24px}
+#experiences .section-head {margin-top:0}
+#experiences img {display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;object-position:center 62%}
+#experiences .card-meta {color:var(--teal)}
+#experiences h3 {margin:8px 0}
+#experiences h3 a {color:var(--text)}
+#experiences h3 a::after {content:" ↗";color:var(--blue);font-size:.8em}
+.experience-links {margin-top:auto;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;font-size:14px}
+.experience-links a:last-child {margin-left:auto;font-size:12px;color:var(--muted)}
