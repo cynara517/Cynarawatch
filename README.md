@@ -4,9 +4,31 @@
 
 A bilingual home for **My Benchmarks**, **My Papers and Conferences**, **My Competitions** and **ChemWatch**. The existing repository URL, data feeds, CLI and monitoring skill remain available.
 
-[Visit CynaraWatch](https://cynara517.github.io/Cynarawatch/?lang=en) · [My Benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) · [My Papers and Conferences](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en) ([BIBM 2025](https://biod.whu.edu.cn/bibm2025/) · [MDA 2024](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/)) · [My Competitions](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en) · [ChemWatch](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=en)
+[Visit CynaraWatch](https://cynara517.github.io/Cynarawatch/?lang=en) · [My Benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) · [My Papers and Conferences](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en) · [My Competitions](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en) · [ChemWatch](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=en)
 
 Build the shared navigation and bilingual pages with `python3 scripts/build_site.py`. Paper translations are maintained in `content/papers-translations.json`; Chinese stories live in `dist/papers/app.js`. Third-party paper figures retain their source licenses; see `dist/papers/assets/ATTRIBUTION.md`.
+
+## My Papers and Conferences
+
+| Journal | Year | Paper |
+| --- | --- | --- |
+| Information Fusion | 2026 | [ODE-aware learning for biopharmaceutical forecasting](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#work/ode) |
+| IEEE Transactions on Instrumentation and Measurement | 2026 | [Accessible AI for batch biochemical processes](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#work/accessible) |
+| Expert Systems with Applications | 2026 | [PALM · Phase-aware time series modeling for fermentation](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#work/palm) · **Accepted** |
+| Expert Systems with Applications | 2025 | [Gate-based GWNet for process quality prediction](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#work/gwnet) |
+| Applied Soft Computing | 2025 | [Soft sensing for biopharmaceutical processes](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#work/softsensor) |
+| IEEE Internet of Things Journal | 2025 | [Multiagent reinforcement learning for task offloading](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#work/multiagent) |
+| Automation Application | 2021 | [Sleep monitoring with textile sensors](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#undergraduate/sleep) |
+| Frontiers in Psychology | 2021 | [Exercise and kinesiophobia in a retired athlete](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#undergraduate/exercise) |
+| Mathematical Problems in Engineering | 2021 | [Evaluating the Chongqing International Marathon](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#undergraduate/marathon) |
+
+| Conference or summer school | Year | My participation |
+| --- | --- | --- |
+| IEEE ICPADS | 2026 | Conference paper · [Bio-Process Safeguard](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#work/safeguard) |
+| [IEEE BIBM](https://biod.whu.edu.cn/bibm2025/) | 2025 | [Attendee](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#conferences) · Wuhan · Talks on bioinformatics and biomedicine |
+| [LMU Munich · MDA](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | 2024 | [Summer school](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#conferences) · Munich · Applied machine learning to finance projects |
+| CAMMIC | 2022 | Conference paper · [Tracking Asian giant hornets with SVM and BA-SVM](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#undergraduate/hornets) |
+| ISPP | 2022 | Conference paper · [Face recognition with Softmax-BP](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#undergraduate/face) |
 
 ## My Competitions
 

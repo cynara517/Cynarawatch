@@ -4,9 +4,31 @@
 
 陈诗凡的中英文研究主页，包含 **我的评测、我的论文与会议、我的比赛和化学观测站**。现有仓库地址、数据接口、CLI 和监测技能继续可用。
 
-[访问总站](https://cynara517.github.io/Cynarawatch/?lang=zh) · [我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) · [我的论文与会议](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh) ([BIBM 2025](https://biod.whu.edu.cn/bibm2025/) · [MDA 2024](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/)) · [我的比赛](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=zh)
+[访问总站](https://cynara517.github.io/Cynarawatch/?lang=zh) · [我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) · [我的论文与会议](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh) · [我的比赛](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=zh)
 
 运行 `python3 scripts/build_site.py` 生成共享导航与中英文页面。论文译文位于 `content/papers-translations.json`，中文叙述位于 `dist/papers/app.js`。论文图片保留各自来源许可，见 `dist/papers/assets/ATTRIBUTION.md`。
+
+## 我的论文与会议
+
+| 期刊 | 年份 | 论文 |
+| --- | --- | --- |
+| Information Fusion | 2026 | [融合 ODE 动力学的生物制药过程预测](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#work/ode) |
+| IEEE Transactions on Instrumentation and Measurement | 2026 | [复杂批次生化过程的 AI 研究与数据共享](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#work/accessible) |
+| Expert Systems with Applications | 2026 | [PALM · 工业发酵时间序列的阶段感知建模](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#work/palm) · **已录用** |
+| Expert Systems with Applications | 2025 | [门控 GWNet 与过程质量预测](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#work/gwnet) |
+| Applied Soft Computing | 2025 | [生物制药过程软测量网络](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#work/softsensor) |
+| IEEE Internet of Things Journal | 2025 | [多智能体强化学习与任务卸载](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#work/multiagent) |
+| 自动化应用 | 2021 | [基于织物传感器的睡眠检测系统](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#undergraduate/sleep) |
+| Frontiers in Psychology | 2021 | [退役运动员的运动干预与运动恐惧](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#undergraduate/exercise) |
+| Mathematical Problems in Engineering | 2021 | [重庆国际马拉松赛事评价指标体系](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#undergraduate/marathon) |
+
+| 会议或暑校 | 年份 | 参与情况 |
+| --- | --- | --- |
+| IEEE ICPADS | 2026 | 会议论文 · [Bio-Process Safeguard](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#work/safeguard) |
+| [IEEE BIBM](https://biod.whu.edu.cn/bibm2025/) | 2025 | [参会听讲](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#conferences) · 武汉 · 生物信息学与生物医学专题报告 |
+| [慕尼黑大学 MDA](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | 2024 | [暑期学习](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#conferences) · 慕尼黑 · 巩固机器学习基础，参与金融项目 |
+| CAMMIC | 2022 | 会议论文 · [基于 SVM 和 BA-SVM 的亚洲大黄蜂轨迹追踪](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#undergraduate/hornets) |
+| ISPP | 2022 | 会议论文 · [开运算与 Softmax-BP 人脸识别](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#undergraduate/face) |
 
 ## 我的比赛
 
