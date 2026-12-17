@@ -24,3 +24,35 @@
 #experiences h3 a::after {content:" ↗";color:var(--blue);font-size:.8em}
 .experience-links {margin-top:auto;display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;font-size:14px}
 .experience-links a:last-child {margin-left:auto;font-size:12px;color:var(--muted)}
+
+/* Inline figure previews keep the article and scroll position in place. */
+.paper-cover,.figure-trigger {border:0;width:100%;cursor:zoom-in}
+.paper-cover {border-bottom:1px solid var(--line)}
+.figure-trigger {display:block;background:transparent;padding:0}
+.paper-cover:focus-visible {outline:3px solid var(--blue);outline-offset:-4px}
+html:has(.figure-viewer[open]) {overflow:hidden}
+.figure-viewer {
+  position:fixed;inset:0;margin:0;padding:0;border:0;
+  width:100%;height:100%;max-width:none;max-height:none;
+  color:var(--text);background:transparent;overflow:hidden;
+}
+.figure-viewer[open] {display:flex;flex-direction:column}
+.figure-viewer::backdrop {background:rgba(5,12,23,.94)}
+.figure-tools {
+  display:flex;align-items:center;justify-content:flex-end;gap:12px;
+  padding:max(12px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 12px 16px;
+}
+.figure-tools button {
+  display:flex;align-items:center;gap:8px;min-height:44px;padding:6px 16px;
+  border-radius:8px;border:1px solid var(--line);font-size:15px;
+  background:var(--panel);color:var(--text);
+}
+.figure-tools .figure-close {background:var(--text);color:var(--bg);font-weight:600}
+.figure-close span:first-child {font-size:24px;line-height:1}
+.figure-tools button:hover,.figure-tools button:focus-visible {outline:2px solid var(--teal);outline-offset:2px}
+.figure-stage {
+  min-height:0;flex:1;overflow:auto;overscroll-behavior:contain;cursor:zoom-out;
+  margin:0 2vw max(3vh,env(safe-area-inset-bottom));
+}
+.figure-stage img {display:block;object-fit:contain;width:100%;height:100%;max-width:none}
+.figure-stage.enlarged img {width:200%;height:200%}
