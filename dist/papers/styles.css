@@ -46,3 +46,19 @@ html:has(.figure-viewer[open]) {overflow:hidden}
 }
 .figure-stage img {display:block;object-fit:contain;width:100%;height:100%;max-width:none}
 .figure-stage.enlarged img {width:200%;height:200%}
+
+#conferences {scroll-margin-top:20px}
+.event-list {padding:0;margin:0;list-style:none}
+.event-list li {display:grid;grid-template-columns:1fr 228px;gap:28px;align-items:center;border-top:1px solid var(--line);padding:22px 0}
+.event-list h3 {display:inline;margin:0 0 0 10px;font-size:19px;vertical-align:middle}
+.event-list p {margin:6px 0 0;color:var(--muted)}
+.event-list .event-date {font-size:14px;color:var(--text)}
+.event-list figure {margin:0}
+.event-list img {display:block;border-radius:6px;width:100%;height:auto}
+.event-list figcaption {font-size:12px;margin-top:4px}
+.event-list figcaption a {color:var(--muted)}
+@media(max-width:740px){
+  .event-list li {grid-template-columns:1fr;gap:12px}
+  .event-list h3 {display:block;margin:8px 0 0}
+  .event-list figure {max-width:340px}
+}

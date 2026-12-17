@@ -2,20 +2,11 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-A bilingual home for **My Benchmarks**, **My Papers**, **My Competitions** and **ChemWatch**. The existing repository URL, data feeds, CLI and monitoring skill remain available.
+A bilingual home for **My Benchmarks**, **My Papers and Conferences**, **My Competitions** and **ChemWatch**. The existing repository URL, data feeds, CLI and monitoring skill remain available.
 
-[Visit CynaraWatch](https://cynara517.github.io/Cynarawatch/?lang=en) · [My Benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) · [My Papers](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en) · [My Competitions](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en) · [ChemWatch](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=en)
+[Visit CynaraWatch](https://cynara517.github.io/Cynarawatch/?lang=en) · [My Benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) · [My Papers and Conferences](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en) ([BIBM 2025](https://biod.whu.edu.cn/bibm2025/) · [MDA 2024](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/)) · [My Competitions](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=en) · [ChemWatch](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=en)
 
 Build the shared navigation and bilingual pages with `python3 scripts/build_site.py`. Paper translations are maintained in `content/papers-translations.json`; Chinese stories live in `dist/papers/app.js`. Third-party paper figures retain their source licenses; see `dist/papers/assets/ATTRIBUTION.md`.
-
-## My Papers
-
-[All publications](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=en#publications) · [Photo credits](dist/papers/assets/ATTRIBUTION.md#summer-school-and-conference-photographs)
-
-| Summer school / Conference | When and where | My participation | Photo |
-| --- | --- | --- | --- |
-| [LMU Munich · MDA Summer School](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | August 2024<br>Munich, Germany | I studied machine learning fundamentals and applied them to finance projects. | [<img src="dist/papers/assets/misu-library.jpg" width="144" alt="MISU website photo © IUCM">](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) |
-| [IEEE BIBM 2025](https://biod.whu.edu.cn/bibm2025/) | 15–18 December 2025<br>Wuhan, China | I attended several talks on bioinformatics and biomedicine as an audience member. | [<img src="dist/papers/assets/bibm-wuhan.jpg" width="144" alt="IEEE BIBM 2025 in Wuhan, TL Meeting">](https://biod.whu.edu.cn/bibm2025/) |
 
 ## My Competitions
 

@@ -6,7 +6,7 @@ DIST=ROOT/'dist'
 def header(section,base=''):
  links = [
   ('benchmarks', 'benchmarks/index.html', '我的评测', 'My Benchmarks'),
-  ('papers', 'papers/index.html', '我的论文', 'My Papers'),
+  ('papers', 'papers/index.html', '我的论文与会议', 'My Papers and Conferences'),
   ('competitions', 'competitions/index.html', '我的比赛', 'My Competitions'),
   ('chemwatch', 'chemwatch.html', '化学观测站', 'ChemWatch'),
  ]
@@ -31,7 +31,7 @@ for path in (DIST/'benchmarks').glob('*.html'):
  path.write_text(s);chrome(path,'benchmarks','../')
 chemnav='<nav class="section-nav" aria-label="化学观测站" data-en-aria="ChemWatch"><a href="#overview" data-nav="overview" data-en="Overview">概览</a><a href="#catalog" data-nav="catalog" data-en="Catalog">数据目录</a><a href="#connect" data-nav="connect" data-en="Connect an agent">连接智能体</a><a href="#method" data-nav="method" data-en="Methods">统计方法</a></nav>'
 chrome(DIST/'chemwatch.html','chemwatch',subnav=chemnav)
-papernav='<nav class="section-nav" aria-label="论文导航" data-en-aria="Paper navigation"><a href="#overview" data-en="Research overview">研究概览</a><a href="#publications" data-en="All publications">全部成果</a><a href="#undergraduate" data-en="Undergraduate explorations">本科探索</a><a href="#about" data-en="About & collaboration">关于与合作</a></nav>'
+papernav='<nav class="section-nav" aria-label="论文导航" data-en-aria="Paper navigation"><a href="#overview" data-en="Research overview">研究概览</a><a href="#publications" data-en="All publications">全部成果</a><a href="#conferences" data-en="Conferences &amp; summer schools">会议与暑校</a><a href="#undergraduate" data-en="Undergraduate explorations">本科探索</a><a href="#about" data-en="About & collaboration">关于与合作</a></nav>'
 chrome(DIST/'papers/index.html','papers','../',papernav)
 (DIST/'index.html').write_text((ROOT/'content/home.html').read_text().replace('<!-- SITE_HEADER -->',header('home')))
 competitions = (ROOT / 'content/competitions.html').read_text()

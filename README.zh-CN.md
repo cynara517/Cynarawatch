@@ -2,20 +2,11 @@
 
 [English](README.md) | **简体中文**
 
-陈诗凡的中英文研究主页，包含 **我的评测、我的论文、我的比赛和化学观测站**。现有仓库地址、数据接口、CLI 和监测技能继续可用。
+陈诗凡的中英文研究主页，包含 **我的评测、我的论文与会议、我的比赛和化学观测站**。现有仓库地址、数据接口、CLI 和监测技能继续可用。
 
-[访问总站](https://cynara517.github.io/Cynarawatch/?lang=zh) · [我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) · [我的论文](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh) · [我的比赛](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=zh)
+[访问总站](https://cynara517.github.io/Cynarawatch/?lang=zh) · [我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) · [我的论文与会议](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh) ([BIBM 2025](https://biod.whu.edu.cn/bibm2025/) · [MDA 2024](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/)) · [我的比赛](https://cynara517.github.io/Cynarawatch/competitions/index.html?lang=zh) · [化学观测站](https://cynara517.github.io/Cynarawatch/chemwatch.html?lang=zh)
 
 运行 `python3 scripts/build_site.py` 生成共享导航与中英文页面。论文译文位于 `content/papers-translations.json`，中文叙述位于 `dist/papers/app.js`。论文图片保留各自来源许可，见 `dist/papers/assets/ATTRIBUTION.md`。
-
-## 我的论文
-
-[全部论文](https://cynara517.github.io/Cynarawatch/papers/index.html?lang=zh#publications) · [图片来源](dist/papers/assets/ATTRIBUTION.md#summer-school-and-conference-photographs)
-
-| 暑校 / 会议 | 时间与地点 | 我的经历 | 照片 |
-| --- | --- | --- | --- |
-| [慕尼黑大学 MDA 暑校](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) | 2024 年 8 月<br>德国慕尼黑 | 我在暑校巩固了机器学习基础，并把所学方法用在几个金融项目中。 | [<img src="dist/papers/assets/misu-library.jpg" width="144" alt="慕尼黑大学暑校官网配图 © IUCM">](https://www.lmu.de/en/study/all-degrees-and-programs/programs-for-international-visiting-students/munich-international-summer-university/summer-academies/artificial-intelligence-ai-and-machine-learning/) |
-| [IEEE BIBM 2025](https://biod.whu.edu.cn/bibm2025/) | 2025 年 12 月 15–18 日<br>中国武汉 | 我以听众身份参会，现场听了几场关于生物信息学和生物医学的报告。 | [<img src="dist/papers/assets/bibm-wuhan.jpg" width="144" alt="武汉 IEEE BIBM 2025 会场，TL Meeting">](https://biod.whu.edu.cn/bibm2025/) |
 
 ## 我的比赛
 
