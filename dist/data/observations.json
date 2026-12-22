@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "checked_at": "2026-12-21T08:09:11.009388Z",
+  "checked_at": "2026-12-22T08:15:46.528355Z",
   "items": [
     {
       "id": "uspto-full",
@@ -84,9 +84,9 @@
     },
     {
       "id": "matbench",
-      "revision": "77c2508f7300914d2cdbd8d7d981af5e17c98998",
-      "url": "https://github.com/materialsproject/matbench/commit/77c2508f7300914d2cdbd8d7d981af5e17c98998",
-      "upstream_date": "2026-12-18T06:35:25Z",
+      "revision": "b43343d055caacb1c01d0ee30baf1850d09ccdca",
+      "url": "https://github.com/materialsproject/matbench/commit/b43343d055caacb1c01d0ee30baf1850d09ccdca",
+      "upstream_date": "2026-12-21T16:15:52Z",
       "signal": "repository_change",
       "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
     },
@@ -379,11 +379,27 @@
   ],
   "errors": [
     {
+      "id": "erythromycin-efp",
+      "error": "The read operation timed out"
+    },
+    {
       "id": "deltascience",
       "error": "DeltaScience task schema changed; refusing partial snapshot"
     }
   ],
   "events": [
+    {
+      "id": "matbench",
+      "name": "Matbench",
+      "observation": {
+        "revision": "b43343d055caacb1c01d0ee30baf1850d09ccdca",
+        "url": "https://github.com/materialsproject/matbench/commit/b43343d055caacb1c01d0ee30baf1850d09ccdca",
+        "upstream_date": "2026-12-21T16:15:52Z",
+        "signal": "repository_change",
+        "note": "仓库或指定路径提交变化；不代表数据记录数量增长"
+      },
+      "observed_at": "2026-12-22T08:15:46.528355Z"
+    },
     {
       "id": "matbench",
       "name": "Matbench",
