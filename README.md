@@ -8,6 +8,28 @@ A bilingual home for **My Benchmarks**, **My Papers and Conferences**, **My Comp
 
 Build the shared navigation and bilingual pages with `python3 scripts/build_site.py`. Paper translations are maintained in `content/papers-translations.json`; Chinese stories live in `dist/papers/app.js`. Third-party paper figures retain their source licenses; see `dist/papers/assets/ATTRIBUTION.md`.
 
+## My Benchmarks
+
+DeltaScience v1.1 includes four new tasks I designed under the guidance of Qingguo Zhou. I expanded my focus from organic reactions and molecular design to materials science, exploring whether scientific agents can reconstruct three-dimensional crystal structures from limited experimental observations and reliably assess competing candidate structures.
+
+| DeltaScience v1.1 | Task | Model scores |
+| --- | --- | --- |
+| [CHEM-011](https://deltascience.bohrium.com/questions/CHEM-011) · CSF-4 | Chiral ligand design for two substrates and prediction of attack preferences under configuration inversion | [View scores](https://cynara517.github.io/Cynarawatch/benchmarks/chem-011.html?lang=en) |
+| [MAT-006](https://deltascience.bohrium.com/questions/MAT-006) · CSF-6 | Solving two anhydrous polymorphs of one organic molecule from powder X-ray diffraction patterns | [View scores](https://cynara517.github.io/Cynarawatch/benchmarks/mat-006.html?lang=en) |
+| [MAT-007](https://deltascience.bohrium.com/questions/MAT-007) · CSF-7 | Reconstructing three-dimensional molecular crystal packing from a single powder diffraction pattern | [View scores](https://cynara517.github.io/Cynarawatch/benchmarks/mat-007.html?lang=en) |
+| [MAT-008](https://deltascience.bohrium.com/questions/MAT-008) · CSF-8 | Ranking molecular crystal structures and identifying experimentally observed polymorphs | [View scores](https://cynara517.github.io/Cynarawatch/benchmarks/mat-008.html?lang=en) |
+
+[DeltaScience v1.1 report](https://deltascience.bohrium.com/report) · [Score snapshot](dist/benchmarks/archive/2026-12-24-v1.1-model-scores.json) · 13 model and harness combinations, five runs per task.
+
+<details>
+<summary>DeltaScience v1.0 · Chemistry notes and fusion physics contributions</summary>
+
+[My benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) includes four chemistry design notes (C-01, CSF-1, CSF-2 and CSF-3) covering research inspiration, tools, verification and model performance. I also contributed to [four fusion physics tasks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en#collaborations) (B01, LH-1, LH-2 and LH-3). I adapted them to Harbor, refined the verifiers, checked the ground truth and full-reward reference solutions, and designed anti-cheating checks using the Terminal-Bench-Science rubric.
+
+The v1.0 chemistry tables retain the [25 November 2026 scores](dist/benchmarks/archive/2026-11-27-model-scores.json), archived on 27 November. Pending rounds are excluded from the mean.
+
+</details>
+
 ## My Papers and Conferences
 
 | Journal | Year | Paper |
@@ -154,6 +176,8 @@ Automatic refresh does not automatically admit every new benchmark. Daily jobs r
 
 ## Local development and validation
 
+Edit `content/benchmarks.json` and run `python3 scripts/build_site.py` to regenerate the static pages. The portfolio shares the main site's language preference and can be read offline; external papers still require an internet connection. Only curated design notes and public metadata are included.
+
 ```sh
 python3 scripts/build_catalog.py
 python3 scripts/refresh.py
@@ -194,11 +218,3 @@ Each group includes its actual query, last successful timestamp and error status
 This catalog distributes resource metadata and links, not raw chemical experimental data. Verify each source's data license separately: a software license does not automatically cover its datasets.
 
 Code is MIT-licensed. Design inspired by [Scaling Biology](https://wconnell.github.io/scaling-bio/), independently implemented.
-
-## My benchmark design notes
-
-[My benchmarks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en) includes four chemistry design notes (C-01, CSF-1, CSF-2 and CSF-3) covering research inspiration, tools, verification and model performance. I also contributed to [four fusion physics tasks](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=en#collaborations) (B01, LH-1, LH-2 and LH-3). I adapted them to Harbor, refined the verifiers, checked the ground truth and full-reward reference solutions, and designed anti-cheating checks using the Terminal-Bench-Science rubric.
-
-The preserved public score snapshot is dated November 25, 2026 and was saved on November 27. Tables list the model, harness and score out of 100, identifying incomplete sets of scored rounds. Pending rounds are excluded from the mean.
-
-Edit `content/benchmarks.json` and run `python3 scripts/build_site.py` to regenerate the static pages. The portfolio shares the main site's language preference and can be read offline; external papers still require an internet connection. Only curated design notes and public metadata are included.

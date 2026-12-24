@@ -10,3 +10,16 @@ header nav{margin-left:auto}.language-switch{display:flex;align-items:center;gap
 .contribution p{color:var(--muted)}
 
 .hero h1{text-wrap:balance}
+
+#v1-1 {margin-bottom:64px}
+#v1-1 h3,.detail-hero:has(.release-label) h1 {text-wrap:balance}
+#v1-1 .task-top,.detail-hero .task-top {flex-wrap:wrap;gap:10px}
+.release-label {display:inline-block;padding:3px 10px;border:1px solid #32665f;border-radius:6px;background:#163834;color:#97ecdc;font-size:13px}
+.detail-hero .byline {margin-top:10px}
+.release-scores {max-width:920px;margin:36px auto}
+.release-scores h3 {font-size:24px;margin-bottom:8px}
+@media(max-width:580px){
+  .release-scores .score-table {table-layout:fixed;overflow-wrap:anywhere}
+  .release-scores th:first-child {width:45%}
+  .release-scores th:last-child {width:27%}
+}

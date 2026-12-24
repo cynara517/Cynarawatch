@@ -5,7 +5,13 @@ import json
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/'dist/benchmarks'
 DATA=json.loads((ROOT/'content/benchmarks.json').read_text())
-SCORES=json.loads((OUT/'archive/2026-11-27-model-scores.json').read_text())
+ARCHIVE='archive/2026-11-27-model-scores.json'
+SCORES=json.loads((OUT/ARCHIVE).read_text())
+RELEASE=DATA['new_release']
+NEW_ARCHIVE='archive/'+RELEASE['archive']
+NEW_SCORES=json.loads((OUT/NEW_ARCHIVE).read_text())
+if NEW_SCORES['version']!=RELEASE['version']:
+ raise ValueError('DeltaScience release and score snapshot do not match')
 TASKS=DATA['tasks']
 
 def pair(zh,en):return {'zh':zh,'en':en}
@@ -17,9 +23,9 @@ def p(zh,en=None,attrs=''):return bi('p',zh,en,attrs)
 def a(url,zh,en,attrs=''):return bi('a',zh,en,attrs=f'href="{escape(url,quote=True)}" {attrs}')
 def ext(url,zh,en):return a(url,zh,en,'target="_blank" rel="noopener noreferrer"')
 
-def shell(title,body,detail=False):
+def shell(title,body,detail=False,archive=ARCHIVE):
  return '''<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'''+bi('title',title['zh']+' · ChemWatch',title['en']+' · ChemWatch')+'''<meta name="description" content="陈诗凡的科研智能体评测设计笔记：灵感、科研意义、工具、科学验收与模型表现。" data-en-content="Shifan Chen's scientific-agent benchmark notes: inspiration, scientific motivation, tools, verification and model performance."><link rel="stylesheet" href="portfolio.css"><script src="../i18n.js" defer blocking="render"></script><script src="portfolio.js" defer></script></head><body>'''+a('#main','跳到正文','Skip to content','class="skip"')+'''<header><a class="brand" href="../index.html"><span class="brandmark">C·</span> ChemWatch</a><nav aria-label="专题导航" data-en-aria="Portfolio navigation">'''+a('../index.html','数据观测站','Observatory')+a('index.html','我的评测设计','My benchmark designs', '' if detail else 'aria-current="page"')+'''<a href="https://github.com/cynara517/Cynarawatch">GitHub</a></nav><div class="language-switch" role="group" aria-label="语言" data-en-aria="Language"><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div></header><main id="main">'''+body+'''</main><footer>'''+bi('span','CynaraWatch / 陈诗凡 · 科研智能体评测设计笔记','ChemWatch / Shifan Chen · Scientific-agent benchmark design notes')+bi('span','题目条目与成绩摘录自 DeltaScience；设计笔记由陈诗凡撰写。','Task entries and scores are excerpted from DeltaScience; design notes are by Shifan Chen.')+bi('span','个人贡献展示 · 非 DeltaScience 或 Terminal-Bench-Science 官方网站','Personal contribution portfolio · Not an official DeltaScience or Terminal-Bench-Science website')+a('archive/2026-11-27-model-scores.json','原站成绩快照','Source score snapshot')+'''</footer></body></html>'''
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'''+bi('title',title['zh']+' · ChemWatch',title['en']+' · ChemWatch')+'''<meta name="description" content="陈诗凡的科研智能体评测设计笔记：灵感、科研意义、工具、科学验收与模型表现。" data-en-content="Shifan Chen's scientific-agent benchmark notes: inspiration, scientific motivation, tools, verification and model performance."><link rel="stylesheet" href="portfolio.css"><script src="../i18n.js" defer blocking="render"></script><script src="portfolio.js" defer></script></head><body>'''+a('#main','跳到正文','Skip to content','class="skip"')+'''<header><a class="brand" href="../index.html"><span class="brandmark">C·</span> ChemWatch</a><nav aria-label="专题导航" data-en-aria="Portfolio navigation">'''+a('../index.html','数据观测站','Observatory')+a('index.html','我的评测设计','My benchmark designs', '' if detail else 'aria-current="page"')+'''<a href="https://github.com/cynara517/Cynarawatch">GitHub</a></nav><div class="language-switch" role="group" aria-label="语言" data-en-aria="Language"><button type="button" data-lang="zh" lang="zh-CN" aria-pressed="true">中文</button><button type="button" data-lang="en" lang="en" aria-pressed="false">EN</button></div></header><main id="main">'''+body+'''</main><footer>'''+bi('span','CynaraWatch / 陈诗凡 · 科研智能体评测设计笔记','ChemWatch / Shifan Chen · Scientific-agent benchmark design notes')+bi('span','题目条目与成绩摘录自 DeltaScience；设计笔记由陈诗凡撰写。','Task entries and scores are excerpted from DeltaScience; design notes are by Shifan Chen.')+bi('span','个人贡献展示 · 非 DeltaScience 或 Terminal-Bench-Science 官方网站','Personal contribution portfolio · Not an official DeltaScience or Terminal-Bench-Science website')+a(archive,'原站成绩快照','Source score snapshot')+'''</footer></body></html>'''
 
 def papers(keys):
  out='<div class="papers">'
@@ -28,27 +34,72 @@ def papers(keys):
   out+=f'<a class="paper" href="{r["url"]}" target="_blank" rel="noopener noreferrer">'+bi('span','论文 / 项目原始来源','Original paper / project',attrs='class="paper-label"')+bi('strong',r['title'])+bi('span',r['meta'])+bi('span','访问原始主页','Visit original page',attrs='class="paper-action"')+'</a>'
  return out+'</div>'
 
-def scoretable(task):
+def scoretable(task,snapshot=SCORES,archive=ARCHIVE):
  rows=[]
- for m in sorted(SCORES['models'],key=lambda m:-(m['scores'][task] if m['scores'][task] is not None else -1)):
+ for m in sorted(snapshot['models'],key=lambda m:-(m['scores'][task] if m['scores'][task] is not None else -1)):
   score=m['scores'][task];n=sum(r[0] is not None for r in m['rounds'][task])
   value='—' if score is None else f'{score:.2f}'
   partial=bi('small',f'已出分 {n}/5 轮',f'{n}/5 rounds scored') if n<5 else ''
   rows.append(f'<tr><th scope="row">{text(m["model"])}</th><td>{text(m["harness"])}</td><td class="score"><strong>{value}</strong>{partial}</td></tr>')
- return bi('h3','原站模型表现','Model performance on DeltaScience')+p('摘录自 DeltaScience · 原站快照 2026-11-25 · 保存于 2026-11-27。','Excerpted from DeltaScience · Source snapshot: 2026-11-25 · Saved: 2026-11-27.',attrs='class="source-note"')+'<div class="score-scroll"><table class="score-table"><thead><tr>'+bi('th','LLM 名称','LLM',attrs='scope="col"')+bi('th','Harness 架构','Harness',attrs='scope="col"')+bi('th','分数 / 100','Score / 100',attrs='scope="col"')+'</tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'+p('分数沿用原站已出分轮次的均分，保留两位小数；未出分轮次不计入，已确认的失败与超时计 0 分。部分轮次结果已单独标明。','Scores follow the source mean over scored rounds, rounded to two decimals. Pending rounds are excluded; confirmed failures and timeouts count as zero. Incomplete sets of rounds are marked.',attrs='class="source-note"')+'<div class="score-sources">'+ext(SCORES['source'],'查看 DeltaScience','View DeltaScience')+a('archive/2026-11-27-model-scores.json','下载成绩快照','Download score snapshot','download')+'</div>'
+ if archive==ARCHIVE:
+  method=pair('分数沿用原站已出分轮次的均分，保留两位小数；未出分轮次不计入，已确认的失败与超时计 0 分。部分轮次结果已单独标明。','Scores follow the source mean over scored rounds, rounded to two decimals. Pending rounds are excluded; confirmed failures and timeouts count as zero. Incomplete sets of rounds are marked.')
+  source_note=pair('摘录自 DeltaScience · 原站快照 2026-11-25 · 保存于 2026-11-27。','Excerpted from DeltaScience · Source snapshot: 2026-11-25 · Saved: 2026-11-27.')
+ else:
+  method=pair('每项分数为五轮评测的平均分，满分 100 分，保留两位小数。','Each score is the mean of five runs on a 100-point scale, rounded to two decimal places.')
+  date=snapshot['snapshot_date']
+  count=len(snapshot['models'])
+  source_note=pair(f'DeltaScience {snapshot["version"]} · {date} · {count} 组模型与 Harness，每组 5 轮。',f'DeltaScience {snapshot["version"]} · {date} · {count} model and harness combinations, five runs each.')
+ return bi('h3','原站模型表现','Model performance on DeltaScience')+p(source_note,attrs='class="source-note"')+'<div class="score-scroll"><table class="score-table"><thead><tr>'+bi('th','LLM 名称','LLM',attrs='scope="col"')+bi('th','Harness 架构','Harness',attrs='scope="col"')+bi('th','分数 / 100','Score / 100',attrs='scope="col"')+'</tr></thead><tbody>'+''.join(rows)+'</tbody></table></div>'+p(method,attrs='class="source-note"')+'<div class="score-sources">'+ext(snapshot['source'],'查看 DeltaScience','View DeltaScience')+a(archive,'下载成绩快照','Download score snapshot','download')+'</div>'
+
+def release_label():
+ version=RELEASE['version']
+ return bi('span',f'DeltaScience {version} 收录',f'Included in DeltaScience {version}',attrs='class="release-label"')
+
+def release_tasks():
+ cards=[]
+ tasks=RELEASE['tasks']
+ for i,t in enumerate(tasks):
+  code=t['id']
+  filename=code.lower()+'.html'
+  title=t['title']
+  codes=code+' · '+t['alias']
+  cards.append(
+   f'<a class="task-card" href="{filename}"><div class="task-top"><span class="code">{codes}</span>'
+   +release_label()+'</div>'+bi('h3',title)+p(t['field'])
+   +bi('span','查看模型表现 →','View model scores →',attrs='class="read"')+'</a>'
+  )
+  following=tasks[(i+1)%len(tasks)]
+  detail=(
+   '<div class="breadcrumb">'+a('index.html#v1-1','返回 v1.1 题目','All v1.1 tasks')+f'<span>/ {code}</span></div>'
+   +'<section class="detail-hero"><div class="task-top"><span class="code">'+codes+'</span>'+release_label()+'</div>'
+   +bi('h1',title)+p(t['field'],attrs='class="version"')
+   +'<div class="byline">'+bi('span','设计：陈诗凡 · 指导：周庆国','Designed by Shifan Chen under the guidance of Qingguo Zhou')
+   +ext('https://deltascience.bohrium.com/questions/'+code,'查看官方题目 ↗','View official task ↗')+'</div></section>'
+   +'<section class="release-scores">'+scoretable(code,NEW_SCORES,NEW_ARCHIVE)+'</section>'
+   +'<nav class="next-notes">'+a('index.html#v1-1','全部 v1.1 新题','All new v1.1 tasks')
+   +a(following['id'].lower()+'.html','下一题 · '+following['id'],'Next task · '+following['id'])+'</nav>'
+  )
+  page_title=pair(code+' · '+title['zh'],code+' · '+title['en'])
+  (OUT/filename).write_text(shell(page_title,detail,True,NEW_ARCHIVE))
+ return (
+  '<section id="v1-1"><div class="section-title">'+bi('h2','DeltaScience v1.1 · 四道新题','DeltaScience v1.1 · Four new tasks')
+  +p('有机化学与材料科学 · 陈诗凡设计，周庆国指导','Organic chemistry and materials science · Designed by Shifan Chen under the guidance of Qingguo Zhou')
+  +'</div><div class="task-grid">'+''.join(cards)+'</div></section>'
+ )
 
 cards=''
 for t in TASKS:
  cards+=f'<a class="task-card" href="{t["id"].lower()}.html"><div class="task-top"><span class="code">{t["id"]}</span>'+bi('span',t['field'])+'</div>'+bi('h3',t['title'])+p(t['question'])+bi('span','阅读设计笔记','Read the design notes',attrs='class="read"')+'</a>'
-body='<section class="hero">'+bi('p','研究笔记 / 评测设计','Research Notes / Benchmark Design',attrs='class="eyebrow"')+bi('h1','从科研灵感，到可验收的智能体任务。','From scientific inspiration to verifiable agent tasks.')+p('在 DeltaScience，我把阅读文献时的思考写进了四道化学题，也参与了四道聚变物理题的实现与验证。','These notes trace four DeltaScience chemistry tasks from the literature to task design. I also describe how I helped implement and verify four fusion physics tasks.',attrs='class="lead"')+'<div class="hero-links">'+a('#tasks','化学题设计笔记','Chemistry design notes','class="button"')+a('#collaborations','我参与的题目','Tasks I contributed to','class="text-link"')+a('#standards','与 Terminal-Bench-Science 的联系','Connection to Terminal-Bench-Science','class="text-link"')+'</div><div class="byline">'+bi('span','作者：陈诗凡','By Shifan Chen')+a('https://deltascience.bohrium.com/','摘录自原网站 DeltaScience','Excerpted from the original DeltaScience website')+'</div></section>'
+body='<section class="hero">'+bi('p','研究笔记 / 评测设计','Research Notes / Benchmark Design',attrs='class="eyebrow"')+bi('h1','从科研灵感，到可验收的智能体任务。','From scientific inspiration to verifiable agent tasks.')+p(RELEASE['intro'],attrs='class="lead"')+'<div class="hero-links">'+a('#v1-1','v1.1 新题与模型表现','v1.1 tasks and scores','class="button"')+a('#tasks','v1.0 化学题笔记','v1.0 chemistry notes','class="text-link"')+a('#collaborations','我参与的题目','Tasks I contributed to','class="text-link"')+a('#standards','与 Terminal-Bench-Science 的联系','Connection to Terminal-Bench-Science','class="text-link"')+'</div><div class="byline">'+bi('span','作者：陈诗凡','By Shifan Chen')+a('https://deltascience.bohrium.com/','摘录自原网站 DeltaScience','Excerpted from the original DeltaScience website')+'</div></section>'
+body+=release_tasks()
 body+='<section class="design-path" aria-label="设计方法" data-en-aria="Design approach">'
 for z,e,z2,e2 in [('灵感来源','Inspiration','论文与研究展示','Papers and research demonstrations'),('科学问题','Scientific question','明确研究边界','Define the scientific scope'),('任务实现','Implementation','工具与交付物','Tools and deliverables'),('评价与反思','Evaluation and reflection','独立验收证据','Independent verification')]:
  body+='<div>'+bi('span',z,e)+bi('strong',z2,e2)+'</div>'
-body+='</section><section id="tasks"><div class="section-title">'+bi('p','我的出题贡献','My Contributions',attrs='class="eyebrow"')+bi('h2','四道化学题，四种科学执行能力','Four chemistry tasks, four facets of scientific execution')+p('我想通过这四道题，考察大语言模型在有机合成和计算化学中的表现。','I used these four tasks to explore how language models perform in organic synthesis and computational chemistry.')+'</div><div class="task-grid">'+cards+'</div></section>'
+body+='</section><section id="tasks"><div class="section-title">'+bi('p','DeltaScience v1.0 · 设计笔记','DeltaScience v1.0 · Design notes',attrs='class="eyebrow"')+bi('h2','四道化学题，四种科学执行能力','Four chemistry tasks, four facets of scientific execution')+p('我想通过这四道题，考察大语言模型在有机合成和计算化学中的表现。','I used these four tasks to explore how language models perform in organic synthesis and computational chemistry.')+'</div><div class="task-grid">'+cards+'</div></section>'
 
 body+=(
  '<section id="collaborations"><div class="section-title">'
- +bi('p','物理学 / 聚变与等离子体','Physics / Fusion and plasma physics',attrs='class="eyebrow"')
+ +bi('p','DeltaScience v1.0 · 聚变与等离子体','DeltaScience v1.0 · Fusion and plasma physics',attrs='class="eyebrow"')
  +bi('h2','我参与的四道题','Four tasks I contributed to')
  +p('这四道题在 DeltaScience 上的署名顺序为林杭、陈诗凡。','DeltaScience lists Hang Lin and Shifan Chen, in that order, for all four tasks.')
  +'</div><div class="task-grid">'
@@ -82,7 +133,7 @@ quotes=[
 for name,ename,q,eq,label,elabel,url in quotes:
  body+='<figure class="quote">'+bi('blockquote',q,eq)+'<figcaption>'+bi('strong',name,ename)+ext(url,label,elabel)+'</figcaption></figure>'
 body+='</div></section>'
-(OUT/'index.html').write_text(shell(pair('我的评测设计','My benchmark designs'),body))
+(OUT/'index.html').write_text(shell(pair('我的评测设计','My benchmark designs'),body,archive=NEW_ARCHIVE))
 for i,t in enumerate(TASKS):
  b='<div class="breadcrumb">'+a('index.html#tasks','全部设计笔记','All design notes')+f'<span>/ {t["id"]}</span></div><section class="detail-hero"><div class="eyebrow">{t["id"]} / '+bi('span',t['field'])+'</div>'+bi('h1',t['title'])+p(t['question'],attrs='class="lead"')+'<p class="version">v1.0</p></section><div class="task-layout"><aside class="contents">'+bi('span','本篇内容','On this page')
  for anchor,z,e in [('origin','灵感与设计','Inspiration and design'),('meaning','科研意义','Scientific motivation'),('tools','科学工具','Scientific tools'),('criteria','科学验收','Verification criteria'),('observations','模型表现与反思','Performance and reflections'),('papers','论文与来源','Papers and sources')]:b+=a('#'+anchor,z,e)
@@ -92,4 +143,6 @@ for i,t in enumerate(TASKS):
  for name,desc in t['criteria']:b+='<div>'+bi('dt',name)+bi('dd',desc)+'</div>'
  b+='</dl></section><section id="observations">'+bi('h2','模型表现与设计反思','Model performance and design reflections')+scoretable(t['id'])+'<div class="reflection">'+bi('span','我的设计反思','My design reflections',attrs='class="label"')+p(t['reflection'])+'</div></section><aside class="boundary">'+bi('h3','科学解释的边界','Scope of scientific interpretation')+p(t['limit'])+'</aside><section id="papers">'+bi('h2','论文与灵感来源','Papers and inspiration')+p('原始研究属于各论文和项目作者；本页呈现我如何将阅读转化为任务设计。','The original research belongs to its paper and project authors. These notes describe how I translated reading into task design.',attrs='class="intro-note"')+papers(t['refs'])+'</section></div></div><nav class="next-notes" aria-label="其他设计笔记" data-en-aria="More design notes">'+a('index.html#tasks','返回四道题','Back to the four tasks')+a(TASKS[(i+1)%4]['id'].lower()+'.html','下一篇：'+TASKS[(i+1)%4]['title']['zh'],'Next: '+TASKS[(i+1)%4]['title']['en'])+'</nav>'
  (OUT/(t['id'].lower()+'.html')).write_text(shell(pair(t['id']+' · '+t['title']['zh'],t['id']+' · '+t['title']['en']),b,True))
-print('Built five bilingual pages with 44 model/harness score rows.')
+pages=1+len(TASKS)+len(RELEASE['tasks'])
+rows=len(TASKS)*len(SCORES['models'])+len(RELEASE['tasks'])*len(NEW_SCORES['models'])
+print(f'Built {pages} bilingual pages with {rows} model/harness score rows.')

@@ -614,5 +614,63 @@
       },
       "url": "https://doi.org/10.1021/acs.jcim.6c00651"
     }
+  },
+  "new_release": {
+    "version": "v1.1",
+    "intro": {
+      "zh": "在 DeltaScience v1.1 中，我在周庆国指导下设计的四道新题被正式收录。这一阶段，我将关注点从有机反应与分子设计进一步拓展至材料科学，探索科研智能体能否从有限的实验观测中反演三维晶体结构，并对不同候选结构作出可靠的科学判断。",
+      "en": "DeltaScience v1.1 includes four new tasks I designed under the guidance of Qingguo Zhou. I expanded my focus from organic reactions and molecular design to materials science, exploring whether scientific agents can reconstruct three-dimensional crystal structures from limited experimental observations and reliably assess competing candidate structures."
+    },
+    "archive": "2026-12-24-v1.1-model-scores.json",
+    "tasks": [
+      {
+        "id": "CHEM-011",
+        "alias": "CSF-4",
+        "title": {
+          "zh": "双底物手性配体设计与构型反转对照的进攻偏好预测",
+          "en": "Chiral ligand design for two substrates and prediction of attack preferences under configuration inversion"
+        },
+        "field": {
+          "zh": "有机化学",
+          "en": "Organic chemistry"
+        }
+      },
+      {
+        "id": "MAT-006",
+        "alias": "CSF-6",
+        "title": {
+          "zh": "从粉末 X 射线衍射图求解同一有机分子的两种无水晶型",
+          "en": "Solving two anhydrous polymorphs of one organic molecule from powder X-ray diffraction patterns"
+        },
+        "field": {
+          "zh": "材料科学 · 高分子与材料化学",
+          "en": "Materials science · Macromolecular and materials chemistry"
+        }
+      },
+      {
+        "id": "MAT-007",
+        "alias": "CSF-7",
+        "title": {
+          "zh": "由单条粉末衍射谱重建分子晶体的三维堆积结构",
+          "en": "Reconstructing three-dimensional molecular crystal packing from a single powder diffraction pattern"
+        },
+        "field": {
+          "zh": "材料科学 · 高分子与材料化学",
+          "en": "Materials science · Macromolecular and materials chemistry"
+        }
+      },
+      {
+        "id": "MAT-008",
+        "alias": "CSF-8",
+        "title": {
+          "zh": "分子晶体候选结构排序与实验多晶型识别",
+          "en": "Ranking molecular crystal structures and identifying experimentally observed polymorphs"
+        },
+        "field": {
+          "zh": "材料科学 · 高分子与材料化学",
+          "en": "Materials science · Macromolecular and materials chemistry"
+        }
+      }
+    ]
   }
 }

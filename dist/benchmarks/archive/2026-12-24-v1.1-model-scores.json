@@ -1,0 +1,1329 @@
+{
+  "source": "https://deltascience.bohrium.com/report",
+  "version": "v1.1",
+  "snapshot_date": "2026-12-24",
+  "retrieved_at": "2026-12-24T20:26:35.553671+08:00",
+  "asset_url": "https://deltascience.bohrium.com/assets/index-HujrnHtQ.js",
+  "asset_sha256": "c4e29cb7173b1bc7c9303ab9415b434ddb80387605243ea736f7e4e81b7db647",
+  "score_scale": [
+    0,
+    100
+  ],
+  "planned_rounds": 5,
+  "method": "Mean of five scored rounds per task, as published by DeltaScience.",
+  "models": [
+    {
+      "id": "gpt-6.3-astra-codex",
+      "model": "GPT-6.3 Astra",
+      "harness": "Codex",
+      "scores": {
+        "CHEM-011": 100,
+        "MAT-006": 100,
+        "MAT-007": 100,
+        "MAT-008": 100
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-007": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-008": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gpt-6.2-astra-codex",
+      "model": "GPT-6.2 Astra",
+      "harness": "Codex",
+      "scores": {
+        "CHEM-011": 100,
+        "MAT-006": 100,
+        "MAT-007": 100,
+        "MAT-008": 100
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-007": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-008": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gpt-6.2-sol-codex",
+      "model": "GPT-6.2 Sol",
+      "harness": "Codex",
+      "scores": {
+        "CHEM-011": 100,
+        "MAT-006": 100,
+        "MAT-007": 100,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-007": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kimi-k3.2-flash-kimi-code",
+      "model": "Kimi K3.2 Flash",
+      "harness": "Kimi Code",
+      "scores": {
+        "CHEM-011": 100,
+        "MAT-006": 0,
+        "MAT-007": 80,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214-dsh",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "harness": "DSH",
+      "scores": {
+        "CHEM-011": 80,
+        "MAT-006": 0,
+        "MAT-007": 80,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "qwen4-max-qoder",
+      "model": "Qwen4-Max",
+      "harness": "Qoder",
+      "scores": {
+        "CHEM-011": 100,
+        "MAT-006": 0,
+        "MAT-007": 20,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kimi-k3.1-pro-kimi-code",
+      "model": "Kimi K3.1 Pro",
+      "harness": "Kimi Code",
+      "scores": {
+        "CHEM-011": 100,
+        "MAT-006": 0,
+        "MAT-007": 0,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hy4-dsh",
+      "model": "HY4",
+      "harness": "DSH",
+      "scores": {
+        "CHEM-011": 100,
+        "MAT-006": 0,
+        "MAT-007": 0,
+        "MAT-008": 20
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "glm-5.4-zcode",
+      "model": "GLM-5.4",
+      "harness": "ZCode",
+      "scores": {
+        "CHEM-011": 60,
+        "MAT-006": 0,
+        "MAT-007": 40,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "coze-2.2-turbo-trae",
+      "model": "Coze 2.2 Turbo",
+      "harness": "TRAE",
+      "scores": {
+        "CHEM-011": 80,
+        "MAT-006": 0,
+        "MAT-007": 20,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doubao-seed-2.2-turbo-trae",
+      "model": "Doubao Seed 2.2 Turbo",
+      "harness": "TRAE",
+      "scores": {
+        "CHEM-011": 60,
+        "MAT-006": 20,
+        "MAT-007": 0,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mimo-v2.6-pro-mimo-code",
+      "model": "MiMo V2.6 Pro",
+      "harness": "MiMo Code",
+      "scores": {
+        "CHEM-011": 40,
+        "MAT-006": 0,
+        "MAT-007": 0,
+        "MAT-008": 0
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "doubao-seed-2.1-pro-trae",
+      "model": "Doubao Seed 2.1 Pro",
+      "harness": "TRAE",
+      "scores": {
+        "CHEM-011": 0,
+        "MAT-006": 0,
+        "MAT-007": 0,
+        "MAT-008": 20
+      },
+      "rounds": {
+        "CHEM-011": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-006": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-007": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ],
+        "MAT-008": [
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            0,
+            "zero"
+          ],
+          [
+            100,
+            "positive"
+          ],
+          [
+            0,
+            "zero"
+          ]
+        ]
+      }
+    }
+  ]
+}

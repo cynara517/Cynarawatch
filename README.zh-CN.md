@@ -8,6 +8,28 @@
 
 运行 `python3 scripts/build_site.py` 生成共享导航与中英文页面。论文译文位于 `content/papers-translations.json`，中文叙述位于 `dist/papers/app.js`。论文图片保留各自来源许可，见 `dist/papers/assets/ATTRIBUTION.md`。
 
+## 我的评测
+
+在 DeltaScience v1.1 中，我在周庆国指导下设计的四道新题被正式收录。这一阶段，我将关注点从有机反应与分子设计进一步拓展至材料科学，探索科研智能体能否从有限的实验观测中反演三维晶体结构，并对不同候选结构作出可靠的科学判断。
+
+| DeltaScience v1.1 收录 | 题目 | 模型表现 |
+| --- | --- | --- |
+| [CHEM-011](https://deltascience.bohrium.com/questions/CHEM-011) · CSF-4 | 双底物手性配体设计与构型反转对照的进攻偏好预测 | [查看成绩](https://cynara517.github.io/Cynarawatch/benchmarks/chem-011.html?lang=zh) |
+| [MAT-006](https://deltascience.bohrium.com/questions/MAT-006) · CSF-6 | 从粉末 X 射线衍射图求解同一有机分子的两种无水晶型 | [查看成绩](https://cynara517.github.io/Cynarawatch/benchmarks/mat-006.html?lang=zh) |
+| [MAT-007](https://deltascience.bohrium.com/questions/MAT-007) · CSF-7 | 由单条粉末衍射谱重建分子晶体的三维堆积结构 | [查看成绩](https://cynara517.github.io/Cynarawatch/benchmarks/mat-007.html?lang=zh) |
+| [MAT-008](https://deltascience.bohrium.com/questions/MAT-008) · CSF-8 | 分子晶体候选结构排序与实验多晶型识别 | [查看成绩](https://cynara517.github.io/Cynarawatch/benchmarks/mat-008.html?lang=zh) |
+
+[DeltaScience v1.1 官方报告](https://deltascience.bohrium.com/report) · [成绩快照](dist/benchmarks/archive/2026-12-24-v1.1-model-scores.json) · 每题 13 组模型与 Harness，每组 5 轮。
+
+<details>
+<summary>DeltaScience v1.0 · 化学题设计笔记与聚变物理合作</summary>
+
+[我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) 保留了 C-01、CSF-1、CSF-2、CSF-3 四篇化学题设计笔记，记录科研灵感、工具、验收标准和模型表现。[我参与的四道聚变物理题](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh#collaborations) 为 B01、LH-1、LH-2、LH-3。我的工作包括适配 Harbor 任务结构、完善评分器、核验真值与满分参考解，以及参照 Terminal-Bench-Science 设计防作弊检查。
+
+v1.0 化学题沿用 [2026-11-25 的原站成绩](dist/benchmarks/archive/2026-11-27-model-scores.json)，保存于 2026-11-27。未出分轮次不计入均分。
+
+</details>
+
 ## 我的论文与会议
 
 | 期刊 | 年份 | 论文 |
@@ -154,6 +176,8 @@ DeltaScience按一个套件统计。每天读取官方公开页面的题单，�
 
 ## 本地开发与验证
 
+编辑 `content/benchmarks.json` 后运行 `python3 scripts/build_site.py` 生成静态页面。页面引用本地 `dist/i18n.js`，支持离线浏览；论文外链需要联网。对 TBS 的描述是方法和标准上的参照，不代表官方收录或认证。不会分发题包、隐藏答案、原始轨迹或内部审查材料。
+
 ```sh
 python3 scripts/build_catalog.py
 python3 scripts/refresh.py
@@ -190,11 +214,3 @@ python3 -m http.server 8888 --directory dist
 本目录提供资源元数据与链接，不分发原始化学实验数据；各来源许可独立核实，软件许可不自动用于数据。
 
 代码MIT许可。设计受[Scaling Biology](https://wconnell.github.io/scaling-bio/)启发，独立实现。
-
-## 我的 Benchmark 设计笔记
-
-[我的评测](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh) 保留了 C-01、CSF-1、CSF-2、CSF-3 四篇化学题设计笔记，记录科研灵感、工具、验收标准和模型表现。[我参与的四道聚变物理题](https://cynara517.github.io/Cynarawatch/benchmarks/index.html?lang=zh#collaborations) 为 B01、LH-1、LH-2、LH-3。我的工作包括适配 Harbor 任务结构、完善评分器、核验真值与满分参考解，以及参照 Terminal-Bench-Science 设计防作弊检查。
-
-原站成绩以 2026-11-25 的公开快照为准，包含模型、Harness、0–100 分与已出分轮次数；2026-11-27 保存至 `dist/benchmarks/archive/2026-11-27-model-scores.json`。未出分轮次不计入均分。
-
-编辑 `content/benchmarks.json` 后运行 `python3 scripts/build_site.py` 生成静态页面。页面引用本地 `dist/i18n.js`，支持离线浏览；论文外链需要联网。对 TBS 的描述是方法和标准上的参照，不代表官方收录或认证。不会分发题包、隐藏答案、原始轨迹或内部审查材料。
