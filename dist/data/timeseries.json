@@ -1,8 +1,6 @@
 {
-  "checked_at": "2026-12-24T08:04:30.549537Z",
-  "errors": [
-    "DataCite: HTTP Error 500: Internal Server Error"
-  ],
+  "checked_at": "2026-12-24T12:44:20.098990Z",
+  "errors": [],
   "publications": {
     "dataset": {
       "": [
@@ -3106,6 +3104,6 @@
         "total": 2847
       }
     ],
-    "as_of": "2026-12-23T08:05:31.428522Z"
+    "as_of": "2026-12-24T12:44:45.236170Z"
   }
 }
