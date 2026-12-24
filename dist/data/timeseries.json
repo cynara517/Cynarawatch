@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23T08:05:08.400043Z",
+  "checked_at": "2026-12-24T08:04:30.549537Z",
   "errors": [
-    "ChEMBL: <urlopen error [Errno 111] Connection refused>"
+    "DataCite: HTTP Error 500: Internal Server Error"
   ],
   "publications": {
     "dataset": {
