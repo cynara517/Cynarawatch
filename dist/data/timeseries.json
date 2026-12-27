@@ -1,8 +1,6 @@
 {
-  "checked_at": "2026-12-26T07:59:14.856201Z",
-  "errors": [
-    "DataCite: HTTP Error 500: Internal Server Error"
-  ],
+  "checked_at": "2026-12-27T07:59:34.504327Z",
+  "errors": [],
   "publications": {
     "dataset": {
       "": [
@@ -3095,7 +3093,7 @@
       },
       {
         "year": 2026,
-        "annual": 408,
+        "annual": 416,
         "partial": true,
         "sources": [
           {
@@ -3103,9 +3101,9 @@
             "url": "https://api.datacite.org/dois?client-id=ethz.marvel&resource-type-id=dataset&page%5Bsize%5D=25&query=publicationYear%3A2026"
           }
         ],
-        "total": 2847
+        "total": 2855
       }
     ],
-    "as_of": "2026-12-25T08:23:09.495225Z"
+    "as_of": "2026-12-27T08:00:21.923661Z"
   }
 }
