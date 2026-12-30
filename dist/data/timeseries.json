@@ -1,8 +1,7 @@
 {
-  "checked_at": "2026-12-29T08:58:03.256071Z",
+  "checked_at": "2026-12-30T08:51:13.389630Z",
   "errors": [
-    "ChEMBL: <urlopen error [Errno 111] Connection refused>",
-    "DataCite: Annual DOI counts 2853 do not reconcile with repository total 2855"
+    "ChEMBL: <urlopen error [Errno 111] Connection refused>"
   ],
   "publications": {
     "dataset": {
@@ -3107,6 +3106,6 @@
         "total": 2855
       }
     ],
-    "as_of": "2026-12-28T09:06:10.892814Z"
+    "as_of": "2026-12-30T08:52:16.340222Z"
   }
 }
