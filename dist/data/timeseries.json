@@ -1,8 +1,6 @@
 {
-  "checked_at": "2027-01-01T09:03:48.206443Z",
-  "errors": [
-    "DataCite: HTTP Error 500: Internal Server Error"
-  ],
+  "checked_at": "2027-01-02T08:41:27.088805Z",
+  "errors": [],
   "publications": {
     "dataset": {
       "": [
@@ -3204,7 +3202,7 @@
       {
         "year": 2026,
         "annual": 416,
-        "partial": true,
+        "partial": false,
         "sources": [
           {
             "label": "DataCite · 2026 年 DOI",
@@ -3212,8 +3210,20 @@
           }
         ],
         "total": 2855
+      },
+      {
+        "year": 2027,
+        "annual": 0,
+        "partial": true,
+        "sources": [
+          {
+            "label": "DataCite · 2027 年 DOI",
+            "url": "https://api.datacite.org/dois?client-id=ethz.marvel&resource-type-id=dataset&page%5Bsize%5D=25&query=publicationYear%3A2027"
+          }
+        ],
+        "total": 2855
       }
     ],
-    "as_of": "2026-12-30T08:52:16.340222Z"
+    "as_of": "2027-01-02T08:42:12.352279Z"
   }
 }
